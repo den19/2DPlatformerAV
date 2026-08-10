@@ -16,6 +16,12 @@ namespace Platformer.Mechanics
         public int maxHP = 1;
 
         /// <summary>
+        /// When true, damage from Decrement never depletes HP (unlimited lives).
+        /// Forced death via Die() still works (e.g. death zones).
+        /// </summary>
+        public bool unlimited;
+
+        /// <summary>
         /// Indicates if the entity should be considered 'alive'.
         /// </summary>
         public bool IsAlive => currentHP > 0;
@@ -31,11 +37,22 @@ namespace Platformer.Mechanics
         }
 
         /// <summary>
+        /// Restore HP to the maximum value.
+        /// </summary>
+        public void SetFull()
+        {
+            currentHP = maxHP;
+        }
+
+        /// <summary>
         /// Decrement the HP of the entity. Will trigger a HealthIsZero event when
-        /// current HP reaches 0.
+        /// current HP reaches 0. No-op when unlimited.
         /// </summary>
         public void Decrement()
         {
+            if (unlimited)
+                return;
+
             currentHP = Mathf.Clamp(currentHP - 1, 0, maxHP);
             if (currentHP == 0)
             {
@@ -45,11 +62,16 @@ namespace Platformer.Mechanics
         }
 
         /// <summary>
-        /// Decrement the HP of the entitiy until HP reaches 0.
+        /// Force HP to 0 and fire HealthIsZero. Used by death zones / PlayerDeath.
         /// </summary>
         public void Die()
         {
-            while (currentHP > 0) Decrement();
+            if (currentHP <= 0)
+                return;
+
+            currentHP = 0;
+            var ev = Schedule<HealthIsZero>();
+            ev.health = this;
         }
 
         void Awake()

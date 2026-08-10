@@ -46,7 +46,18 @@ namespace Platformer.Gameplay
             }
             else
             {
-                Schedule<PlayerDeath>();
+                if (player.IsInvulnerable || !player.health.IsAlive)
+                    return;
+
+                player.health.Decrement();
+                if (!player.health.IsAlive)
+                    return;
+
+                player.BecomeInvulnerable();
+                player.Bounce(new Vector2(enemy.Bounds.center.x < player.Bounds.center.x ? 3f : -3f, 4f));
+                if (player.audioSource && player.ouchAudio)
+                    player.audioSource.PlayOneShot(player.ouchAudio);
+                player.animator.SetTrigger("hurt");
             }
         }
     }

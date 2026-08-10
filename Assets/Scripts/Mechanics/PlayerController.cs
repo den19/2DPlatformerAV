@@ -35,6 +35,11 @@ namespace Platformer.Mechanics
         public Health health;
         public bool controlEnabled = true;
 
+        /// <summary>
+        /// Seconds of invulnerability after taking a non-lethal hit.
+        /// </summary>
+        public float hurtInvulnerabilityDuration = 1f;
+
         bool jump;
         Vector2 move;
         SpriteRenderer spriteRenderer;
@@ -43,8 +48,10 @@ namespace Platformer.Mechanics
 
         private InputAction m_MoveAction;
         private InputAction m_JumpAction;
+        float invulnerableUntil;
 
         public Bounds Bounds => collider2d.bounds;
+        public bool IsInvulnerable => Time.time < invulnerableUntil;
 
         void Awake()
         {
@@ -59,6 +66,13 @@ namespace Platformer.Mechanics
             
             m_MoveAction.Enable();
             m_JumpAction.Enable();
+        }
+
+        public void BecomeInvulnerable(float duration = -1f)
+        {
+            if (duration < 0f)
+                duration = hurtInvulnerabilityDuration;
+            invulnerableUntil = Time.time + duration;
         }
 
         protected override void Update()
@@ -78,6 +92,12 @@ namespace Platformer.Mechanics
             {
                 move.x = 0;
             }
+
+            if (spriteRenderer != null && IsInvulnerable && health.IsAlive)
+                spriteRenderer.enabled = Mathf.FloorToInt(Time.time * 20) % 2 == 0;
+            else if (spriteRenderer != null)
+                spriteRenderer.enabled = true;
+
             UpdateJumpState();
             base.Update();
         }
