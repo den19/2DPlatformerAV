@@ -1,6 +1,7 @@
 using Platformer.Core;
 using Platformer.Mechanics;
 using Platformer.Model;
+using UnityEngine.SceneManagement;
 
 namespace Platformer.Gameplay
 {
@@ -21,6 +22,9 @@ namespace Platformer.Gameplay
             model.player.controlEnabled = false;
             if (victoryZone != null)
                 victoryZone.PlayConfetti();
+
+            if (LevelProgression.IsCampaignLevel(SceneManager.GetActiveScene().name))
+                Simulation.Schedule<LoadNextLevel>(2.5f);
         }
     }
 }

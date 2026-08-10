@@ -1,3 +1,4 @@
+using Platformer.Mechanics;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -24,7 +25,7 @@ namespace Platformer.UI
         [SerializeField] TextMeshProUGUI stubBody;
 
         [Header("Navigation")]
-        [SerializeField] string levelSelectScene = DefaultLevel;
+        [SerializeField] string startScene = DefaultLevel;
         [SerializeField] string continueFallbackScene = DefaultLevel;
 
         [Header("Audio")]
@@ -56,17 +57,26 @@ namespace Platformer.UI
         public AudioSource MenuAudio => audioSource;
         public AudioClip ClickClip => clickClip != null ? clickClip : GetOrCreateClickClip();
 
+        /// <summary>
+        /// Resume the campaign at the last saved level (set on victory / new Start).
+        /// </summary>
         public void OnContinue()
         {
-            var scene = PlayerPrefs.GetString(LastLevelKey, continueFallbackScene);
-            if (string.IsNullOrEmpty(scene))
-                scene = continueFallbackScene;
-            LoadLevel(scene);
+            var scene = PlayerPrefs.GetString(LastLevelKey, string.Empty);
+            if (string.IsNullOrEmpty(scene) || !LevelProgression.IsCampaignLevel(scene))
+                scene = string.IsNullOrEmpty(continueFallbackScene) ? DefaultLevel : continueFallbackScene;
+            SceneManager.LoadScene(scene);
         }
 
-        public void OnLevelSelect()
+        /// <summary>
+        /// Start a new campaign from Level1 and reset saved progress.
+        /// </summary>
+        public void OnStart()
         {
-            LoadLevel(levelSelectScene);
+            var scene = string.IsNullOrEmpty(startScene) ? DefaultLevel : startScene;
+            PlayerPrefs.SetString(LastLevelKey, scene);
+            PlayerPrefs.Save();
+            SceneManager.LoadScene(scene);
         }
 
         public void OnOptions()
@@ -134,13 +144,6 @@ namespace Platformer.UI
             if (stubBody != null)
                 stubBody.text = body;
             stubOverlay.SetActive(true);
-        }
-
-        void LoadLevel(string sceneName)
-        {
-            PlayerPrefs.SetString(LastLevelKey, sceneName);
-            PlayerPrefs.Save();
-            SceneManager.LoadScene(sceneName);
         }
 
         static AudioClip GetOrCreateClickClip()

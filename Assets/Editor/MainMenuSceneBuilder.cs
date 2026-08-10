@@ -37,7 +37,7 @@ namespace PlatformerAV.Editor
         static readonly TileDef[] Tiles =
         {
             new TileDef { Name = "ContinueTile", Label = "CONTINUE", Accent = new Color(0.98f, 0.45f, 0.32f, 1f), Method = nameof(MainMenuController.OnContinue) },
-            new TileDef { Name = "LevelSelectTile", Label = "LEVEL SELECT", Accent = new Color(0.24f, 0.81f, 0.76f, 1f), Method = nameof(MainMenuController.OnLevelSelect) },
+            new TileDef { Name = "StartTile", Label = "START", Accent = new Color(0.24f, 0.81f, 0.76f, 1f), Method = nameof(MainMenuController.OnStart) },
             new TileDef { Name = "OptionsTile", Label = "OPTIONS", Accent = new Color(0.48f, 0.42f, 1f, 1f), Method = nameof(MainMenuController.OnOptions) },
             new TileDef { Name = "CreditsTile", Label = "CREDITS", Accent = new Color(0.95f, 0.79f, 0.30f, 1f), Method = nameof(MainMenuController.OnCredits) },
             new TileDef { Name = "ShareTile", Label = "SHARE", Accent = new Color(0.44f, 0.81f, 0.59f, 1f), Method = nameof(MainMenuController.OnShare) },
@@ -131,7 +131,7 @@ namespace PlatformerAV.Editor
             so.FindProperty("stubTitle").objectReferenceValue = stubTitle;
             so.FindProperty("stubBody").objectReferenceValue = stubBody;
             so.FindProperty("audioSource").objectReferenceValue = audio;
-            so.FindProperty("levelSelectScene").stringValue = "Level1";
+            so.FindProperty("startScene").stringValue = "Level1";
             so.FindProperty("continueFallbackScene").stringValue = "Level1";
             so.ApplyModifiedPropertiesWithoutUndo();
 
@@ -375,24 +375,7 @@ namespace PlatformerAV.Editor
 
         static void EnsureBuildSettings()
         {
-            var list = new System.Collections.Generic.List<EditorBuildSettingsScene>
-            {
-                new EditorBuildSettingsScene(ScenePath, true)
-            };
-
-            if (System.IO.File.Exists(Level1Path))
-                list.Add(new EditorBuildSettingsScene(Level1Path, true));
-
-            foreach (var existing in EditorBuildSettings.scenes)
-            {
-                if (existing == null || string.IsNullOrEmpty(existing.path))
-                    continue;
-                if (existing.path == ScenePath || existing.path == Level1Path)
-                    continue;
-                list.Add(existing);
-            }
-
-            EditorBuildSettings.scenes = list.ToArray();
+            CampaignBuildSettings.Sync(log: false);
         }
     }
 }
