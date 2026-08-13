@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "key": "menu.title",
+      "value": "JUMPALIA 2D"
+    },
+    {
+      "key": "menu.subtitle",
+      "value": "// ĈEFFRAMA LIGO PRETA"
+    },
+    {
+      "key": "menu.continue",
+      "value": "DAŬRIGI"
+    },
+    {
+      "key": "menu.start",
+      "value": "KOMENCI"
+    },
+    {
+      "key": "menu.options",
+      "value": "AGORDOJ"
+    },
+    {
+      "key": "menu.credits",
+      "value": "KREDITOJ"
+    },
+    {
+      "key": "menu.share",
+      "value": "KUNHAVI"
+    },
+    {
+      "key": "menu.exit",
+      "value": "ELIRI"
+    },
+    {
+      "key": "menu.coming_soon",
+      "value": "BALDAŬ"
+    },
+    {
+      "key": "menu.tap_to_close",
+      "value": "Tuŝu por fermi"
+    },
+    {
+      "key": "options.title",
+      "value": "AGORDOJ"
+    },
+    {
+      "key": "options.language",
+      "value": "Lingvo"
+    },
+    {
+      "key": "credits.body",
+      "value": "JUMPALIA2D\ndensappstudio\nFarita per Unity"
+    },
+    {
+      "key": "share.message",
+      "value": "Mi ludas JUMPALIA2D!"
+    },
+    {
+      "key": "share.copied",
+      "value": "Mesaĝo kopiita:\n{0}"
+    },
+    {
+      "key": "lang.picker.title",
+      "value": "LINGVO"
+    },
+    {
+      "key": "lang.picker.close",
+      "value": "FINITE"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "key": "menu.title",
+      "value": "JUMPALIA 2D"
+    },
+    {
+      "key": "menu.subtitle",
+      "value": "// MAINFRAME ÜHENDUS VALMIS"
+    },
+    {
+      "key": "menu.continue",
+      "value": "JÄTKA"
+    },
+    {
+      "key": "menu.start",
+      "value": "ALGUS"
+    },
+    {
+      "key": "menu.options",
+      "value": "SEADED"
+    },
+    {
+      "key": "menu.credits",
+      "value": "TIITRID"
+    },
+    {
+      "key": "menu.share",
+      "value": "JAGA"
+    },
+    {
+      "key": "menu.exit",
+      "value": "VÄLJU"
+    },
+    {
+      "key": "menu.coming_soon",
+      "value": "VARSTI"
+    },
+    {
+      "key": "menu.tap_to_close",
+      "value": "Puuduta sulgemiseks"
+    },
+    {
+      "key": "options.title",
+      "value": "SEADED"
+    },
+    {
+      "key": "options.language",
+      "value": "Keel"
+    },
+    {
+      "key": "credits.body",
+      "value": "JUMPALIA2D\ndensappstudio\nTehtud Unityga"
+    },
+    {
+      "key": "share.message",
+      "value": "Mängin JUMPALIA2D!"
+    },
+    {
+      "key": "share.copied",
+      "value": "Sõnum kopeeritud:\n{0}"
+    },
+    {
+      "key": "lang.picker.title",
+      "value": "KEEL"
+    },
+    {
+      "key": "lang.picker.close",
+      "value": "VALMIS"
+    }
+  ]
+}

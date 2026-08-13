@@ -1,3 +1,4 @@
+using Jumpalia2D.I18n;
 using Platformer.Mechanics;
 using TMPro;
 using UnityEngine;
@@ -9,8 +10,7 @@ using UnityEditor;
 namespace Platformer.UI
 {
     /// <summary>
-    /// Title-screen stub logic. UI layout lives in the MainMenu scene hierarchy;
-    /// this component only wires actions, version text, and stub overlays.
+    /// Title-screen logic: navigation, share, credits stub, and language picker.
     /// </summary>
     public class MainMenuController : MonoBehaviour
     {
@@ -23,6 +23,7 @@ namespace Platformer.UI
         [SerializeField] GameObject stubOverlay;
         [SerializeField] TextMeshProUGUI stubTitle;
         [SerializeField] TextMeshProUGUI stubBody;
+        [SerializeField] LanguagePickerController languagePicker;
 
         [Header("Navigation")]
         [SerializeField] string startScene = DefaultLevel;
@@ -54,12 +55,26 @@ namespace Platformer.UI
                 versionLabel.text = $"v{Application.version}";
         }
 
+        void OnEnable()
+        {
+            if (LocalizationService.Instance != null)
+                LocalizationService.Instance.Changed += OnLanguageChanged;
+        }
+
+        void OnDisable()
+        {
+            if (LocalizationService.Instance != null)
+                LocalizationService.Instance.Changed -= OnLanguageChanged;
+        }
+
+        void OnLanguageChanged()
+        {
+            // LocalizedTmp components refresh themselves; keep stub closed language-safe.
+        }
+
         public AudioSource MenuAudio => audioSource;
         public AudioClip ClickClip => clickClip != null ? clickClip : GetOrCreateClickClip();
 
-        /// <summary>
-        /// Resume the campaign at the last saved level (set on victory / new Start).
-        /// </summary>
         public void OnContinue()
         {
             var scene = PlayerPrefs.GetString(LastLevelKey, string.Empty);
@@ -68,9 +83,6 @@ namespace Platformer.UI
             SceneManager.LoadScene(scene);
         }
 
-        /// <summary>
-        /// Start a new campaign from Level1 and reset saved progress.
-        /// </summary>
         public void OnStart()
         {
             var scene = string.IsNullOrEmpty(startScene) ? DefaultLevel : startScene;
@@ -81,17 +93,32 @@ namespace Platformer.UI
 
         public void OnOptions()
         {
-            ShowStub("OPTIONS", "Options stub. Audio / controls settings will land here.");
+            if (languagePicker != null)
+            {
+                HideStub();
+                languagePicker.Show();
+                return;
+            }
+
+            var loc = LocalizationService.Instance;
+            ShowStub(
+                loc != null ? loc.Get("options.title") : "OPTIONS",
+                loc != null ? loc.Get("options.language") : "Language");
         }
 
         public void OnCredits()
         {
-            ShowStub("CREDITS", "2D Platformer AV\ndensappstudio\nMade with Unity");
+            var loc = LocalizationService.Instance;
+            ShowStub(
+                loc != null ? loc.Get("menu.credits") : "CREDITS",
+                loc != null ? loc.Get("credits.body") : "JUMPALIA2D\ndensappstudio\nMade with Unity");
         }
 
         public void OnShare()
         {
-            const string message = "I'm playing 2D Platformer AV!";
+            var loc = LocalizationService.Instance;
+            string message = loc != null ? loc.Get("share.message") : "I'm playing JUMPALIA2D!";
+            string shareTitle = loc != null ? loc.Get("menu.share") : "Share";
 #if UNITY_ANDROID && !UNITY_EDITOR
             try
             {
@@ -103,7 +130,7 @@ namespace Platformer.UI
                     intent.Call<AndroidJavaObject>("putExtra", intentClass.GetStatic<string>("EXTRA_TEXT"), message);
                     using (var unity = new AndroidJavaClass("com.unity3d.player.UnityPlayer"))
                     using (var activity = unity.GetStatic<AndroidJavaObject>("currentActivity"))
-                    using (var chooser = intentClass.CallStatic<AndroidJavaObject>("createChooser", intent, "Share"))
+                    using (var chooser = intentClass.CallStatic<AndroidJavaObject>("createChooser", intent, shareTitle))
                     {
                         activity.Call("startActivity", chooser);
                     }
@@ -112,11 +139,14 @@ namespace Platformer.UI
             catch (System.Exception e)
             {
                 Debug.LogWarning("Share failed: " + e.Message);
-                ShowStub("SHARE", message);
+                ShowStub(shareTitle, message);
             }
 #else
             GUIUtility.systemCopyBuffer = message;
-            ShowStub("SHARE", "Message copied to clipboard:\n" + message);
+            string copied = loc != null
+                ? string.Format(loc.Get("share.copied"), message)
+                : "Message copied to clipboard:\n" + message;
+            ShowStub(shareTitle, copied);
 #endif
         }
 
@@ -139,10 +169,30 @@ namespace Platformer.UI
         {
             if (stubOverlay == null)
                 return;
+            if (languagePicker != null)
+                languagePicker.Hide();
             if (stubTitle != null)
+            {
                 stubTitle.text = title;
+                var loc = LocalizationService.Instance;
+                if (loc != null)
+                {
+                    stubTitle.isRightToLeftText = loc.IsRtl;
+                    TmpFontCatalog.ApplyTo(stubTitle, loc.CurrentInfo);
+                }
+            }
+
             if (stubBody != null)
+            {
                 stubBody.text = body;
+                var loc = LocalizationService.Instance;
+                if (loc != null)
+                {
+                    stubBody.isRightToLeftText = loc.IsRtl;
+                    TmpFontCatalog.ApplyTo(stubBody, loc.CurrentInfo);
+                }
+            }
+
             stubOverlay.SetActive(true);
         }
 

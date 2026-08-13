@@ -14,7 +14,7 @@ When the user asks to **отправь APK**, **залей APK на телефо
    - Known phones (`Tools/phone_targets.ps1`): `TECNO POVA 7 Ultra 5G` (`-Phone pova`), `TECNO CAMON 20 Pro` (`-Phone camon`)
    - If the user names a phone (CAMON / второй / POVA) → pass `-Phone camon` or `-Phone pova`
    - If unspecified → script tries all known phones (first found wins)
-   - Default APK: `{projectRoot}/com.densappstudio.platformerav.apk`
+   - Default APK: `{projectRoot}/com.densappstudio.jumpalia2d.apk`
 5. Flow: `build_apk.ps1` → headless OBEX push (`Tools/BluetoothObexPush`) → on failure open `fsquirt.exe` and report manual steps.
 6. Remind the user to **Accept** the file on the phone if prompted.
 7. Report whether auto OBEX succeeded or that the fsquirt fallback was opened.

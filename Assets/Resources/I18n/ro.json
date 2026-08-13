@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "key": "menu.title",
+      "value": "JUMPALIA 2D"
+    },
+    {
+      "key": "menu.subtitle",
+      "value": "// LEGĂTURA MAINFRAME ESTE GATA"
+    },
+    {
+      "key": "menu.continue",
+      "value": "CONTINUĂ"
+    },
+    {
+      "key": "menu.start",
+      "value": "START"
+    },
+    {
+      "key": "menu.options",
+      "value": "OPȚIUNI"
+    },
+    {
+      "key": "menu.credits",
+      "value": "GENERIC"
+    },
+    {
+      "key": "menu.share",
+      "value": "DISTRIBUIE"
+    },
+    {
+      "key": "menu.exit",
+      "value": "IEȘIRE"
+    },
+    {
+      "key": "menu.coming_soon",
+      "value": "ÎN CURÂND"
+    },
+    {
+      "key": "menu.tap_to_close",
+      "value": "Atingeți pentru a închide"
+    },
+    {
+      "key": "options.title",
+      "value": "OPȚIUNI"
+    },
+    {
+      "key": "options.language",
+      "value": "Limbă"
+    },
+    {
+      "key": "credits.body",
+      "value": "JUMPALIA2D\ndensappstudio\nCreat cu Unity"
+    },
+    {
+      "key": "share.message",
+      "value": "Joc JUMPALIA2D!"
+    },
+    {
+      "key": "share.copied",
+      "value": "Mesaj copiat:\n{0}"
+    },
+    {
+      "key": "lang.picker.title",
+      "value": "LIMBĂ"
+    },
+    {
+      "key": "lang.picker.close",
+      "value": "GATA"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "key": "menu.title",
+      "value": "JUMPALIA 2D"
+    },
+    {
+      "key": "menu.subtitle",
+      "value": "// SPOJENÍ S MAINFRAME PŘIPRAVENO"
+    },
+    {
+      "key": "menu.continue",
+      "value": "POKRAČOVAT"
+    },
+    {
+      "key": "menu.start",
+      "value": "START"
+    },
+    {
+      "key": "menu.options",
+      "value": "MOŽNOSTI"
+    },
+    {
+      "key": "menu.credits",
+      "value": "TITULKY"
+    },
+    {
+      "key": "menu.share",
+      "value": "SDÍLET"
+    },
+    {
+      "key": "menu.exit",
+      "value": "KONEC"
+    },
+    {
+      "key": "menu.coming_soon",
+      "value": "JIŽ BRZY"
+    },
+    {
+      "key": "menu.tap_to_close",
+      "value": "Klepněte pro zavření"
+    },
+    {
+      "key": "options.title",
+      "value": "MOŽNOSTI"
+    },
+    {
+      "key": "options.language",
+      "value": "Jazyk"
+    },
+    {
+      "key": "credits.body",
+      "value": "JUMPALIA2D\ndensappstudio\nVytvořeno v Unity"
+    },
+    {
+      "key": "share.message",
+      "value": "Hraju JUMPALIA2D!"
+    },
+    {
+      "key": "share.copied",
+      "value": "Zpráva zkopírována:\n{0}"
+    },
+    {
+      "key": "lang.picker.title",
+      "value": "JAZYK"
+    },
+    {
+      "key": "lang.picker.close",
+      "value": "HOTOVO"
+    }
+  ]
+}

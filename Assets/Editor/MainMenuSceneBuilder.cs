@@ -1,3 +1,4 @@
+using Jumpalia2D.I18n;
 using Platformer.UI;
 using TMPro;
 using UnityEditor;
@@ -9,16 +10,15 @@ using UnityEngine.EventSystems;
 using UnityEngine.InputSystem.UI;
 using UnityEngine.UI;
 
-namespace PlatformerAV.Editor
+namespace Jumpalia2D.Editor
 {
     /// <summary>
     /// Builds a static MainMenu scene hierarchy (Canvas UI authored in the scene),
-    /// wires button events, and pins MainMenu as build index 0.
+    /// wires button events, localization, language picker, and pins MainMenu as build index 0.
     /// </summary>
     public static class MainMenuSceneBuilder
     {
         const string ScenePath = "Assets/Scenes/MainMenu.unity";
-        const string Level1Path = "Assets/Scenes/Level1.unity";
         const string OrbitronPath = "Assets/Mod Assets/Mod Resources/Fonts/Orbitron-Regular SDF.asset";
         const string UiWhitePath = "Assets/Art/UI/UiWhite.png";
 
@@ -29,22 +29,23 @@ namespace PlatformerAV.Editor
         struct TileDef
         {
             public string Name;
-            public string Label;
+            public string LocKey;
+            public string FallbackLabel;
             public Color Accent;
             public string Method;
         }
 
         static readonly TileDef[] Tiles =
         {
-            new TileDef { Name = "ContinueTile", Label = "CONTINUE", Accent = new Color(0.98f, 0.45f, 0.32f, 1f), Method = nameof(MainMenuController.OnContinue) },
-            new TileDef { Name = "StartTile", Label = "START", Accent = new Color(0.24f, 0.81f, 0.76f, 1f), Method = nameof(MainMenuController.OnStart) },
-            new TileDef { Name = "OptionsTile", Label = "OPTIONS", Accent = new Color(0.48f, 0.42f, 1f, 1f), Method = nameof(MainMenuController.OnOptions) },
-            new TileDef { Name = "CreditsTile", Label = "CREDITS", Accent = new Color(0.95f, 0.79f, 0.30f, 1f), Method = nameof(MainMenuController.OnCredits) },
-            new TileDef { Name = "ShareTile", Label = "SHARE", Accent = new Color(0.44f, 0.81f, 0.59f, 1f), Method = nameof(MainMenuController.OnShare) },
-            new TileDef { Name = "ExitTile", Label = "EXIT", Accent = new Color(0.92f, 0.34f, 0.34f, 1f), Method = nameof(MainMenuController.OnExit) },
+            new TileDef { Name = "ContinueTile", LocKey = "menu.continue", FallbackLabel = "CONTINUE", Accent = new Color(0.98f, 0.45f, 0.32f, 1f), Method = nameof(MainMenuController.OnContinue) },
+            new TileDef { Name = "StartTile", LocKey = "menu.start", FallbackLabel = "START", Accent = new Color(0.24f, 0.81f, 0.76f, 1f), Method = nameof(MainMenuController.OnStart) },
+            new TileDef { Name = "OptionsTile", LocKey = "menu.options", FallbackLabel = "OPTIONS", Accent = new Color(0.48f, 0.42f, 1f, 1f), Method = nameof(MainMenuController.OnOptions) },
+            new TileDef { Name = "CreditsTile", LocKey = "menu.credits", FallbackLabel = "CREDITS", Accent = new Color(0.95f, 0.79f, 0.30f, 1f), Method = nameof(MainMenuController.OnCredits) },
+            new TileDef { Name = "ShareTile", LocKey = "menu.share", FallbackLabel = "SHARE", Accent = new Color(0.44f, 0.81f, 0.59f, 1f), Method = nameof(MainMenuController.OnShare) },
+            new TileDef { Name = "ExitTile", LocKey = "menu.exit", FallbackLabel = "EXIT", Accent = new Color(0.92f, 0.34f, 0.34f, 1f), Method = nameof(MainMenuController.OnExit) },
         };
 
-        [MenuItem("PlatformerAV/Create Main Menu Scene")]
+        [MenuItem("JUMPALIA2D/Create Main Menu Scene")]
         public static void CreateFromMenu()
         {
             CreateOrRefresh();
@@ -111,7 +112,7 @@ namespace PlatformerAV.Editor
             srt.offsetMin = Vector2.zero;
             srt.offsetMax = Vector2.zero;
 
-            BuildHeader(canvasGo.transform, white, titleFont, out var headerAnim);
+            BuildHeader(canvasGo.transform, white, titleFont);
             BuildTileGrid(canvasGo.transform, white, titleFont, controller, audio);
             var version = CreateTmp("Version", canvasGo.transform, body, $"v{Application.version}", 22f,
                 new Color(0.70f, 0.78f, 0.92f, 0.75f));
@@ -125,25 +126,27 @@ namespace PlatformerAV.Editor
             BuildStubOverlay(canvasGo.transform, white, titleFont, body, controller,
                 out var stubOverlay, out var stubTitle, out var stubBody);
 
+            var languagePicker = BuildLanguagePicker(canvasGo.transform, white, titleFont, body);
+
             var so = new SerializedObject(controller);
             so.FindProperty("versionLabel").objectReferenceValue = version;
             so.FindProperty("stubOverlay").objectReferenceValue = stubOverlay;
             so.FindProperty("stubTitle").objectReferenceValue = stubTitle;
             so.FindProperty("stubBody").objectReferenceValue = stubBody;
+            so.FindProperty("languagePicker").objectReferenceValue = languagePicker;
             so.FindProperty("audioSource").objectReferenceValue = audio;
             so.FindProperty("startScene").stringValue = "Level1";
             so.FindProperty("continueFallbackScene").stringValue = "Level1";
             so.ApplyModifiedPropertiesWithoutUndo();
 
             EditorUtility.SetDirty(controller);
-            EditorUtility.SetDirty(headerAnim);
             EditorSceneManager.SaveScene(scene, ScenePath);
             AssetDatabase.Refresh();
             EnsureBuildSettings();
             Debug.Log($"MainMenuSceneBuilder: saved static UI at {ScenePath}");
         }
 
-        static void BuildHeader(Transform canvas, Sprite white, TMP_FontAsset font, out MainMenuHeaderAnimation anim)
+        static void BuildHeader(Transform canvas, Sprite white, TMP_FontAsset font)
         {
             var header = CreateUiObject("Header", canvas);
             var hrt = header.GetComponent<RectTransform>();
@@ -153,7 +156,7 @@ namespace PlatformerAV.Editor
             hrt.anchoredPosition = new Vector2(0f, -20f);
             hrt.sizeDelta = new Vector2(900f, 260f);
 
-            anim = header.AddComponent<MainMenuHeaderAnimation>();
+            var anim = header.AddComponent<MainMenuHeaderAnimation>();
             var ringA = CreateRing(header.transform, "RingA", white, 120f, new Color(0.33f, 0.80f, 0.95f, 0.55f), 5f, 52f);
             var ringB = CreateRing(header.transform, "RingB", white, 150f, new Color(0.98f, 0.45f, 0.32f, 0.40f), 3f, 52f);
             var core = CreateImage("Core", header.transform, white, new Color(0.55f, 0.85f, 1f, 0.85f), false);
@@ -162,18 +165,18 @@ namespace PlatformerAV.Editor
             crt.anchoredPosition = new Vector2(0f, 52f);
             crt.sizeDelta = new Vector2(40f, 40f);
 
-            var title = CreateTmp("Title", header.transform, font, "PLATFORMER AV", 58f, Color.white);
+            var title = CreateLocalizedTmp("Title", header.transform, font, "menu.title", "JUMPALIA 2D", 58f, Color.white);
             var trt = title.rectTransform;
             trt.anchorMin = trt.anchorMax = trt.pivot = new Vector2(0.5f, 0.5f);
             trt.anchoredPosition = new Vector2(0f, -48f);
             trt.sizeDelta = new Vector2(860f, 70f);
 
-            var subtitle = CreateTmp("Subtitle", header.transform, font, "// MAINFRAME LINK READY", 20f,
+            var subtitle = CreateLocalizedTmp("Subtitle", header.transform, font, "menu.subtitle", "// MAINFRAME LINK READY", 20f,
                 new Color(0.40f, 0.85f, 0.90f, 0.85f));
             var srt = subtitle.rectTransform;
             srt.anchorMin = srt.anchorMax = srt.pivot = new Vector2(0.5f, 0.5f);
             srt.anchoredPosition = new Vector2(0f, -96f);
-            srt.sizeDelta = new Vector2(720f, 36f);
+            srt.sizeDelta = new Vector2(860f, 36f);
 
             var so = new SerializedObject(anim);
             so.FindProperty("ringA").objectReferenceValue = ringA;
@@ -261,7 +264,7 @@ namespace PlatformerAV.Editor
             Stretch(ring.GetComponent<RectTransform>(), -8f);
             ring.SetActive(false);
 
-            var label = CreateTmp("Label", tileGo.transform, font, def.Label, 34f, Color.white);
+            var label = CreateLocalizedTmp("Label", tileGo.transform, font, def.LocKey, def.FallbackLabel, 34f, Color.white);
             Stretch(label.rectTransform);
             label.rectTransform.offsetMin = new Vector2(12f, 16f);
             label.rectTransform.offsetMax = new Vector2(-12f, -12f);
@@ -317,7 +320,7 @@ namespace PlatformerAV.Editor
             brt.offsetMin = new Vector2(36f, 72f);
             brt.offsetMax = new Vector2(-36f, -80f);
 
-            var hint = CreateTmp("CloseHint", card.transform, bodyFont, "Tap anywhere to close", 20f,
+            var hint = CreateLocalizedTmp("CloseHint", card.transform, bodyFont, "menu.tap_to_close", "Tap anywhere to close", 20f,
                 new Color(0.70f, 0.78f, 0.92f, 0.8f));
             var hrt = hint.rectTransform;
             hrt.anchorMin = new Vector2(0f, 0f);
@@ -330,6 +333,188 @@ namespace PlatformerAV.Editor
             button.targetGraphic = dim;
             UnityEventTools.AddVoidPersistentListener(button.onClick, controller.HideStub);
             stubOverlay.SetActive(false);
+        }
+
+        static LanguagePickerController BuildLanguagePicker(Transform canvas, Sprite white, TMP_FontAsset titleFont, TMP_FontAsset bodyFont)
+        {
+            var root = CreateUiObject("LanguagePickerOverlay", canvas);
+            Stretch(root.GetComponent<RectTransform>());
+            var dim = root.AddComponent<Image>();
+            dim.sprite = white;
+            dim.color = IttenLanguagePalette.ScreenBg;
+            dim.raycastTarget = true;
+
+            var panel = CreateUiObject("Panel", root.transform);
+            Stretch(panel.GetComponent<RectTransform>(), 48f);
+
+            var title = CreateLocalizedTmp("Title", panel.transform, titleFont, "lang.picker.title", "LANGUAGE", 56f, Color.white);
+            var trt = title.rectTransform;
+            trt.anchorMin = new Vector2(0f, 1f);
+            trt.anchorMax = new Vector2(1f, 1f);
+            trt.pivot = new Vector2(0.5f, 1f);
+            trt.anchoredPosition = new Vector2(0f, -8f);
+            trt.sizeDelta = new Vector2(-24f, 72f);
+
+            var priority = CreateUiObject("PriorityRow", panel.transform);
+            var prt = priority.GetComponent<RectTransform>();
+            prt.anchorMin = new Vector2(0f, 1f);
+            prt.anchorMax = new Vector2(1f, 1f);
+            prt.pivot = new Vector2(0.5f, 1f);
+            prt.anchoredPosition = new Vector2(0f, -96f);
+            prt.sizeDelta = new Vector2(0f, 168f);
+            var pLayout = priority.AddComponent<HorizontalLayoutGroup>();
+            pLayout.spacing = 16f;
+            pLayout.childControlHeight = true;
+            pLayout.childControlWidth = true;
+            pLayout.childForceExpandHeight = true;
+            pLayout.childForceExpandWidth = true;
+            pLayout.padding = new RectOffset(8, 8, 0, 0);
+
+            var scrollGo = CreateUiObject("Scroll", panel.transform);
+            var srt = scrollGo.GetComponent<RectTransform>();
+            srt.anchorMin = new Vector2(0f, 0f);
+            srt.anchorMax = new Vector2(1f, 1f);
+            srt.offsetMin = new Vector2(0f, 140f);
+            srt.offsetMax = new Vector2(0f, -280f);
+            var scroll = scrollGo.AddComponent<ScrollRect>();
+            scroll.horizontal = false;
+            scroll.vertical = true;
+            scroll.movementType = ScrollRect.MovementType.Clamped;
+            scroll.scrollSensitivity = 40f;
+
+            var viewport = CreateUiObject("Viewport", scrollGo.transform);
+            Stretch(viewport.GetComponent<RectTransform>());
+            viewport.AddComponent<RectMask2D>();
+            var vpImg = viewport.AddComponent<Image>();
+            vpImg.sprite = white;
+            vpImg.color = new Color(1f, 1f, 1f, 0.02f);
+            vpImg.raycastTarget = true;
+
+            var content = CreateUiObject("Content", viewport.transform);
+            var crt = content.GetComponent<RectTransform>();
+            crt.anchorMin = new Vector2(0f, 1f);
+            crt.anchorMax = new Vector2(1f, 1f);
+            crt.pivot = new Vector2(0.5f, 1f);
+            crt.anchoredPosition = Vector2.zero;
+            crt.sizeDelta = new Vector2(0f, 0f);
+            var vLayout = content.AddComponent<VerticalLayoutGroup>();
+            vLayout.spacing = 14f;
+            vLayout.childControlHeight = true;
+            vLayout.childControlWidth = true;
+            vLayout.childForceExpandHeight = false;
+            vLayout.childForceExpandWidth = true;
+            vLayout.padding = new RectOffset(8, 8, 8, 8);
+            var fitter = content.AddComponent<ContentSizeFitter>();
+            fitter.verticalFit = ContentSizeFitter.FitMode.PreferredSize;
+
+            scroll.viewport = viewport.GetComponent<RectTransform>();
+            scroll.content = crt;
+
+            var langs = LanguageCatalog.All;
+            var markers = new LanguageTileMarker[langs.Length];
+            for (int i = 0; i < langs.Length; i++)
+            {
+                bool priorityTile = i < 3;
+                var parent = priorityTile ? priority.transform : content.transform;
+                markers[i] = CreateLanguageTile(parent, white, bodyFont != null ? bodyFont : titleFont, langs[i], priorityTile);
+            }
+
+            var closeGo = CreateUiObject("CloseButton", panel.transform);
+            var closeRt = closeGo.GetComponent<RectTransform>();
+            closeRt.anchorMin = new Vector2(0.15f, 0f);
+            closeRt.anchorMax = new Vector2(0.85f, 0f);
+            closeRt.pivot = new Vector2(0.5f, 0f);
+            closeRt.anchoredPosition = new Vector2(0f, 24f);
+            closeRt.sizeDelta = new Vector2(0f, 100f);
+            var closeImg = closeGo.AddComponent<Image>();
+            closeImg.sprite = white;
+            closeImg.color = new Color(0.24f, 0.81f, 0.76f, 1f);
+            var closeBtn = closeGo.AddComponent<Button>();
+            closeBtn.targetGraphic = closeImg;
+            var closeLabel = CreateLocalizedTmp("Label", closeGo.transform, titleFont, "lang.picker.close", "DONE", 44f,
+                new Color(0.05f, 0.05f, 0.07f, 1f));
+            Stretch(closeLabel.rectTransform, 8f);
+
+            var picker = root.AddComponent<LanguagePickerController>();
+            var so = new SerializedObject(picker);
+            so.FindProperty("root").objectReferenceValue = root;
+            so.FindProperty("titleLabel").objectReferenceValue = title;
+            so.FindProperty("closeLabel").objectReferenceValue = closeLabel;
+            so.FindProperty("closeButton").objectReferenceValue = closeBtn;
+            var tilesProp = so.FindProperty("tiles");
+            tilesProp.arraySize = markers.Length;
+            for (int i = 0; i < markers.Length; i++)
+                tilesProp.GetArrayElementAtIndex(i).objectReferenceValue = markers[i];
+            so.ApplyModifiedPropertiesWithoutUndo();
+
+            UnityEventTools.AddVoidPersistentListener(closeBtn.onClick, picker.Hide);
+
+            root.SetActive(false);
+            return picker;
+        }
+
+        static LanguageTileMarker CreateLanguageTile(Transform parent, Sprite white, TMP_FontAsset font, LanguageInfo info, bool priority)
+        {
+            var colors = IttenLanguagePalette.ForIndex(info.PaletteIndex);
+            float h = priority ? 160f : 140f;
+
+            var go = CreateUiObject("Lang_" + info.Code, parent);
+            var rt = go.GetComponent<RectTransform>();
+            rt.sizeDelta = new Vector2(0f, h);
+            var le = go.AddComponent<LayoutElement>();
+            le.minHeight = h;
+            le.preferredHeight = h;
+            le.flexibleWidth = 1f;
+
+            var outlineGo = CreateImage("Outline", go.transform, white, colors.Outline, true);
+            var outline = outlineGo.GetComponent<Image>();
+            outline.enabled = false;
+            outline.raycastTarget = false;
+
+            var fillGo = CreateImage("Fill", go.transform, white, colors.Fill, false);
+            Stretch(fillGo.GetComponent<RectTransform>(), 6f);
+            var fill = fillGo.GetComponent<Image>();
+            fill.raycastTarget = true;
+
+            var accentGo = CreateImage("Accent", go.transform, white, colors.Accent, false);
+            var art = accentGo.GetComponent<RectTransform>();
+            art.anchorMin = new Vector2(0f, 0f);
+            art.anchorMax = new Vector2(0.2f, 1f);
+            art.offsetMin = new Vector2(6f, 6f);
+            art.offsetMax = new Vector2(0f, -6f);
+
+            var label = CreateTmp("Label", go.transform, font, info.Endonym, priority ? 48f : 40f, colors.Text);
+            label.alignment = TextAlignmentOptions.MidlineLeft;
+            label.isRightToLeftText = info.Rtl;
+            Stretch(label.rectTransform);
+            label.rectTransform.offsetMin = new Vector2(priority ? 72f : 64f, 16f);
+            label.rectTransform.offsetMax = new Vector2(-72f, -16f);
+
+            var check = CreateTmp("Check", go.transform, font, "✓", 52f, colors.Text);
+            var crt = check.rectTransform;
+            crt.anchorMin = crt.anchorMax = crt.pivot = new Vector2(1f, 0.5f);
+            crt.anchoredPosition = new Vector2(-28f, 0f);
+            crt.sizeDelta = new Vector2(56f, 56f);
+            check.gameObject.SetActive(false);
+
+            var button = go.AddComponent<Button>();
+            button.targetGraphic = fill;
+            var colorsBtn = button.colors;
+            colorsBtn.normalColor = Color.white;
+            colorsBtn.highlightedColor = new Color(1.08f, 1.08f, 1.08f, 1f);
+            colorsBtn.pressedColor = new Color(0.9f, 0.9f, 0.9f, 1f);
+            colorsBtn.fadeDuration = 0.08f;
+            button.colors = colorsBtn;
+
+            var marker = go.AddComponent<LanguageTileMarker>();
+            var mso = new SerializedObject(marker);
+            mso.FindProperty("code").stringValue = info.Code;
+            mso.FindProperty("outline").objectReferenceValue = outline;
+            mso.FindProperty("check").objectReferenceValue = check.gameObject;
+            mso.FindProperty("button").objectReferenceValue = button;
+            mso.ApplyModifiedPropertiesWithoutUndo();
+            UnityEventTools.AddVoidPersistentListener(button.onClick, marker.OnClicked);
+            return marker;
         }
 
         static GameObject CreateUiObject(string name, Transform parent)
@@ -362,6 +547,16 @@ namespace PlatformerAV.Editor
             tmp.color = color;
             tmp.alignment = TextAlignmentOptions.Center;
             tmp.raycastTarget = false;
+            return tmp;
+        }
+
+        static TextMeshProUGUI CreateLocalizedTmp(string name, Transform parent, TMP_FontAsset font, string key, string fallback, float size, Color color)
+        {
+            var tmp = CreateTmp(name, parent, font, fallback, size, color);
+            var loc = tmp.gameObject.AddComponent<LocalizedTmp>();
+            var so = new SerializedObject(loc);
+            so.FindProperty("key").stringValue = key;
+            so.ApplyModifiedPropertiesWithoutUndo();
             return tmp;
         }
 

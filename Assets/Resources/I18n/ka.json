@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "key": "menu.title",
+      "value": "JUMPALIA 2D"
+    },
+    {
+      "key": "menu.subtitle",
+      "value": "// ძირითადი კავშირი მზადაა"
+    },
+    {
+      "key": "menu.continue",
+      "value": "გაგრძელება"
+    },
+    {
+      "key": "menu.start",
+      "value": "დაწყება"
+    },
+    {
+      "key": "menu.options",
+      "value": "პარამეტრები"
+    },
+    {
+      "key": "menu.credits",
+      "value": "ტიტრები"
+    },
+    {
+      "key": "menu.share",
+      "value": "გაზიარება"
+    },
+    {
+      "key": "menu.exit",
+      "value": "გასვლა"
+    },
+    {
+      "key": "menu.coming_soon",
+      "value": "მალე"
+    },
+    {
+      "key": "menu.tap_to_close",
+      "value": "დახურვისთვის შეეხეთ"
+    },
+    {
+      "key": "options.title",
+      "value": "პარამეტრები"
+    },
+    {
+      "key": "options.language",
+      "value": "ენა"
+    },
+    {
+      "key": "credits.body",
+      "value": "JUMPALIA2D\ndensappstudio\nშექმნილია Unity-ით"
+    },
+    {
+      "key": "share.message",
+      "value": "ვთამაშობ JUMPALIA2D!"
+    },
+    {
+      "key": "share.copied",
+      "value": "შეტყობინება დაკოპირდა:\n{0}"
+    },
+    {
+      "key": "lang.picker.title",
+      "value": "ენა"
+    },
+    {
+      "key": "lang.picker.close",
+      "value": "მზადაა"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "key": "menu.title",
+      "value": "JUMPALIA 2D"
+    },
+    {
+      "key": "menu.subtitle",
+      "value": "// PAGRINDINIO KOMPIUTERIO RYŠYS PARUOŠTAS"
+    },
+    {
+      "key": "menu.continue",
+      "value": "TĘSTI"
+    },
+    {
+      "key": "menu.start",
+      "value": "PRADĖTI"
+    },
+    {
+      "key": "menu.options",
+      "value": "NUSTATYMAI"
+    },
+    {
+      "key": "menu.credits",
+      "value": "KŪRĖJAI"
+    },
+    {
+      "key": "menu.share",
+      "value": "DALINTIS"
+    },
+    {
+      "key": "menu.exit",
+      "value": "IŠEITI"
+    },
+    {
+      "key": "menu.coming_soon",
+      "value": "NETRUKUS"
+    },
+    {
+      "key": "menu.tap_to_close",
+      "value": "Palieskite kad uždarytumėte"
+    },
+    {
+      "key": "options.title",
+      "value": "NUSTATYMAI"
+    },
+    {
+      "key": "options.language",
+      "value": "Kalba"
+    },
+    {
+      "key": "credits.body",
+      "value": "JUMPALIA2D\ndensappstudio\nSukurta su Unity"
+    },
+    {
+      "key": "share.message",
+      "value": "Žaidžiu JUMPALIA2D!"
+    },
+    {
+      "key": "share.copied",
+      "value": "Žinutė nukopijuota:\n{0}"
+    },
+    {
+      "key": "lang.picker.title",
+      "value": "KALBA"
+    },
+    {
+      "key": "lang.picker.close",
+      "value": "ATLIKTA"
+    }
+  ]
+}

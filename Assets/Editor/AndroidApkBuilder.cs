@@ -6,25 +6,25 @@ using System.Text.RegularExpressions;
 using UnityEditor;
 using UnityEngine;
 
-namespace PlatformerAV.Editor
+namespace Jumpalia2D.Editor
 {
     /// <summary>
-    /// Release Android APK into the project root as <c>com.densappstudio.platformerav.apk</c>.
+    /// Release Android APK into the project root as <c>com.densappstudio.jumpalia2d.apk</c>.
     /// Bumps Version patch + Bundle Version Code, signs with densappstudio keystore.
-    /// Menu: 2DPlatformerAV → Build Release APK (project root). Batch: BuildFromBatch.
+    /// Menu: JUMPALIA2D → Build Release APK (project root). Batch: BuildFromBatch.
     /// Invoke only when asked («собери APK»).
     /// </summary>
     public static class AndroidApkBuilder
     {
-        public const string ApkFileName = "com.densappstudio.platformerav.apk";
-        public const string ApplicationId = "com.densappstudio.platformerav";
+        public const string ApkFileName = "com.densappstudio.jumpalia2d.apk";
+        public const string ApplicationId = "com.densappstudio.jumpalia2d";
         public const string ReleaseKeystorePath = @"C:/git/cloud/den.kolesov..keystore";
         public const string ReleaseKeyAlias = "main";
 
         const string ScenePath = "Assets/Scenes/Level1.unity";
         const string KeystoreLocalRelative = "Tools/keystore.local.ps1";
 
-        [MenuItem("2DPlatformerAV/Build Release APK (project root)")]
+        [MenuItem("JUMPALIA2D/Build Release APK (project root)")]
         public static void BuildFromMenu()
         {
             var ok = BuildApk(exitEditorOnFinish: false);

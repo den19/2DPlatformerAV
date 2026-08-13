@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "key": "menu.title",
+      "value": "JUMPALIA 2D"
+    },
+    {
+      "key": "menu.subtitle",
+      "value": "// メインフレーム接続準備完了"
+    },
+    {
+      "key": "menu.continue",
+      "value": "つづける"
+    },
+    {
+      "key": "menu.start",
+      "value": "はじめる"
+    },
+    {
+      "key": "menu.options",
+      "value": "オプション"
+    },
+    {
+      "key": "menu.credits",
+      "value": "クレジット"
+    },
+    {
+      "key": "menu.share",
+      "value": "共有"
+    },
+    {
+      "key": "menu.exit",
+      "value": "終了"
+    },
+    {
+      "key": "menu.coming_soon",
+      "value": "近日公開"
+    },
+    {
+      "key": "menu.tap_to_close",
+      "value": "タップして閉じる"
+    },
+    {
+      "key": "options.title",
+      "value": "オプション"
+    },
+    {
+      "key": "options.language",
+      "value": "言語"
+    },
+    {
+      "key": "credits.body",
+      "value": "JUMPALIA2D\ndensappstudio\nUnityで制作"
+    },
+    {
+      "key": "share.message",
+      "value": "JUMPALIA2Dをプレイ中！"
+    },
+    {
+      "key": "share.copied",
+      "value": "メッセージをコピーしました：\n{0}"
+    },
+    {
+      "key": "lang.picker.title",
+      "value": "言語"
+    },
+    {
+      "key": "lang.picker.close",
+      "value": "完了"
+    }
+  ]
+}

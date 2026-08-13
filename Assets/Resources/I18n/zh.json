@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "key": "menu.title",
+      "value": "JUMPALIA 2D"
+    },
+    {
+      "key": "menu.subtitle",
+      "value": "// 主机链路已就绪"
+    },
+    {
+      "key": "menu.continue",
+      "value": "继续"
+    },
+    {
+      "key": "menu.start",
+      "value": "开始"
+    },
+    {
+      "key": "menu.options",
+      "value": "设置"
+    },
+    {
+      "key": "menu.credits",
+      "value": "制作人员"
+    },
+    {
+      "key": "menu.share",
+      "value": "分享"
+    },
+    {
+      "key": "menu.exit",
+      "value": "退出"
+    },
+    {
+      "key": "menu.coming_soon",
+      "value": "即将推出"
+    },
+    {
+      "key": "menu.tap_to_close",
+      "value": "点击任意处关闭"
+    },
+    {
+      "key": "options.title",
+      "value": "设置"
+    },
+    {
+      "key": "options.language",
+      "value": "语言"
+    },
+    {
+      "key": "credits.body",
+      "value": "JUMPALIA2D\ndensappstudio\n使用 Unity 制作"
+    },
+    {
+      "key": "share.message",
+      "value": "我在玩 JUMPALIA2D！"
+    },
+    {
+      "key": "share.copied",
+      "value": "消息已复制：\n{0}"
+    },
+    {
+      "key": "lang.picker.title",
+      "value": "语言"
+    },
+    {
+      "key": "lang.picker.close",
+      "value": "完成"
+    }
+  ]
+}

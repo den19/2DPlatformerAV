@@ -10,11 +10,11 @@
 # Known phones (see Tools/phone_targets.ps1):
 #   pova  -> TECNO POVA 7 Ultra 5G (serial 1445125581103151)
 #   camon -> TECNO CAMON 20 Pro (serial 1026225377001850)
-# Default APK: {projectRoot}/com.densappstudio.platformerav.apk
-# Package id:  com.densappstudio.platformerav
+# Default APK: {projectRoot}/com.densappstudio.jumpalia2d.apk
+# Package id:  com.densappstudio.jumpalia2d
 #
 # If install fails with signature mismatch:
-#   adb uninstall com.densappstudio.platformerav
+#   adb uninstall com.densappstudio.jumpalia2d
 # then re-run with -SkipBuild.
 
 [CmdletBinding()]
@@ -119,10 +119,10 @@ function Get-AdbDeviceLines {
 }
 
 $root = Get-ProjectRoot
-$packageId = "com.densappstudio.platformerav"
+$packageId = "com.densappstudio.jumpalia2d"
 
 if ([string]::IsNullOrWhiteSpace($ApkPath)) {
-    $ApkPath = Join-Path $root "com.densappstudio.platformerav.apk"
+    $ApkPath = Join-Path $root "com.densappstudio.jumpalia2d.apk"
 } elseif (-not [System.IO.Path]::IsPathRooted($ApkPath)) {
     $ApkPath = Join-Path $root $ApkPath
 }

@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "key": "menu.title",
+      "value": "JUMPALIA 2D"
+    },
+    {
+      "key": "menu.subtitle",
+      "value": "// GALVENĀ DATORA SAVIENOJUMS GATAVS"
+    },
+    {
+      "key": "menu.continue",
+      "value": "TURPINĀT"
+    },
+    {
+      "key": "menu.start",
+      "value": "SĀKT"
+    },
+    {
+      "key": "menu.options",
+      "value": "IESTATĪJUMI"
+    },
+    {
+      "key": "menu.credits",
+      "value": "TITRI"
+    },
+    {
+      "key": "menu.share",
+      "value": "DALĪTIES"
+    },
+    {
+      "key": "menu.exit",
+      "value": "IZIET"
+    },
+    {
+      "key": "menu.coming_soon",
+      "value": "DRĪZ"
+    },
+    {
+      "key": "menu.tap_to_close",
+      "value": "Pieskarieties lai aizvērtu"
+    },
+    {
+      "key": "options.title",
+      "value": "IESTATĪJUMI"
+    },
+    {
+      "key": "options.language",
+      "value": "Valoda"
+    },
+    {
+      "key": "credits.body",
+      "value": "JUMPALIA2D\ndensappstudio\nIzveidots ar Unity"
+    },
+    {
+      "key": "share.message",
+      "value": "Es spēlēju JUMPALIA2D!"
+    },
+    {
+      "key": "share.copied",
+      "value": "Ziņa nokopēta:\n{0}"
+    },
+    {
+      "key": "lang.picker.title",
+      "value": "VALODA"
+    },
+    {
+      "key": "lang.picker.close",
+      "value": "GATAVS"
+    }
+  ]
+}

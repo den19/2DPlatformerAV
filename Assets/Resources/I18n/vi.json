@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "key": "menu.title",
+      "value": "JUMPALIA 2D"
+    },
+    {
+      "key": "menu.subtitle",
+      "value": "// LIÊN KẾT MAINFRAME SẴN SÀNG"
+    },
+    {
+      "key": "menu.continue",
+      "value": "TIẾP TỤC"
+    },
+    {
+      "key": "menu.start",
+      "value": "BẮT ĐẦU"
+    },
+    {
+      "key": "menu.options",
+      "value": "TÙY CHỌN"
+    },
+    {
+      "key": "menu.credits",
+      "value": "CREDITS"
+    },
+    {
+      "key": "menu.share",
+      "value": "CHIA SẺ"
+    },
+    {
+      "key": "menu.exit",
+      "value": "THOÁT"
+    },
+    {
+      "key": "menu.coming_soon",
+      "value": "SẮP RA MẮT"
+    },
+    {
+      "key": "menu.tap_to_close",
+      "value": "Chạm để đóng"
+    },
+    {
+      "key": "options.title",
+      "value": "TÙY CHỌN"
+    },
+    {
+      "key": "options.language",
+      "value": "Ngôn ngữ"
+    },
+    {
+      "key": "credits.body",
+      "value": "JUMPALIA2D\ndensappstudio\nLàm với Unity"
+    },
+    {
+      "key": "share.message",
+      "value": "Tôi đang chơi JUMPALIA2D!"
+    },
+    {
+      "key": "share.copied",
+      "value": "Đã sao chép tin nhắn:\n{0}"
+    },
+    {
+      "key": "lang.picker.title",
+      "value": "NGÔN NGỮ"
+    },
+    {
+      "key": "lang.picker.close",
+      "value": "XONG"
+    }
+  ]
+}

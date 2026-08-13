@@ -1,0 +1,6 @@
+SIL Open Font License notice for Noto fonts under Assets/Resources/Fonts/Noto.
+
+Fonts: Noto Sans, Noto Sans Armenian, Noto Sans Georgian, Noto Sans Arabic,
+Noto Sans CJK SC, Noto Sans CJK JP — Copyright 2015–2023 Google Inc.
+Licensed under the SIL Open Font License, Version 1.1.
+https://scripts.sil.org/OFL

@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "key": "menu.title",
+      "value": "JUMPALIA 2D"
+    },
+    {
+      "key": "menu.subtitle",
+      "value": "// ASOSIY ALOQA TAYYOR"
+    },
+    {
+      "key": "menu.continue",
+      "value": "DAVOM ETISH"
+    },
+    {
+      "key": "menu.start",
+      "value": "BOSHLASH"
+    },
+    {
+      "key": "menu.options",
+      "value": "SOZLAMALAR"
+    },
+    {
+      "key": "menu.credits",
+      "value": "MUALLIFLAR"
+    },
+    {
+      "key": "menu.share",
+      "value": "ULASHISH"
+    },
+    {
+      "key": "menu.exit",
+      "value": "CHIQISH"
+    },
+    {
+      "key": "menu.coming_soon",
+      "value": "TEZ ORADA"
+    },
+    {
+      "key": "menu.tap_to_close",
+      "value": "Yopish uchun bosing"
+    },
+    {
+      "key": "options.title",
+      "value": "SOZLAMALAR"
+    },
+    {
+      "key": "options.language",
+      "value": "Til"
+    },
+    {
+      "key": "credits.body",
+      "value": "JUMPALIA2D\ndensappstudio\nUnity bilan yaratilgan"
+    },
+    {
+      "key": "share.message",
+      "value": "Men JUMPALIA2D o'ynayapman!"
+    },
+    {
+      "key": "share.copied",
+      "value": "Xabar nusxalandi:\n{0}"
+    },
+    {
+      "key": "lang.picker.title",
+      "value": "TIL"
+    },
+    {
+      "key": "lang.picker.close",
+      "value": "TAYYOR"
+    }
+  ]
+}

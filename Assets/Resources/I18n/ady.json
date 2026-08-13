@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "key": "menu.title",
+      "value": "JUMPALIA 2D"
+    },
+    {
+      "key": "menu.subtitle",
+      "value": "// НЭХЪЫШЪХЬЭ ЗЭПХЫНЬЫР ХЪуа"
+    },
+    {
+      "key": "menu.continue",
+      "value": "ЕДЖЭНЫГЪЭ"
+    },
+    {
+      "key": "menu.start",
+      "value": "ЩӀэдзапӀэ"
+    },
+    {
+      "key": "menu.options",
+      "value": "ЗэфӀэтыныгъэхэр"
+    },
+    {
+      "key": "menu.credits",
+      "value": "Титрхэр"
+    },
+    {
+      "key": "menu.share",
+      "value": "ЗэхащӀэн"
+    },
+    {
+      "key": "menu.exit",
+      "value": "ИкӀыжын"
+    },
+    {
+      "key": "menu.coming_soon",
+      "value": "Тэрэз"
+    },
+    {
+      "key": "menu.tap_to_close",
+      "value": "Ухын щысэун"
+    },
+    {
+      "key": "options.title",
+      "value": "ЗэфӀэтыныгъэхэр"
+    },
+    {
+      "key": "options.language",
+      "value": "Бзэ"
+    },
+    {
+      "key": "credits.body",
+      "value": "JUMPALIA2D\ndensappstudio\nUnity-мкӀэ зэфӀэгъэхьа"
+    },
+    {
+      "key": "share.message",
+      "value": "Сэ JUMPALIA2D-м сыщыджэгу!"
+    },
+    {
+      "key": "share.copied",
+      "value": "Тхылъэр зэхахьа:\n{0}"
+    },
+    {
+      "key": "lang.picker.title",
+      "value": "БЗЭ"
+    },
+    {
+      "key": "lang.picker.close",
+      "value": "ХЪуа"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "key": "menu.title",
+      "value": "JUMPALIA 2D"
+    },
+    {
+      "key": "menu.subtitle",
+      "value": "// POŁĄCZENIE Z MAINFRAME GOTOWE"
+    },
+    {
+      "key": "menu.continue",
+      "value": "KONTYNUUJ"
+    },
+    {
+      "key": "menu.start",
+      "value": "START"
+    },
+    {
+      "key": "menu.options",
+      "value": "OPCJE"
+    },
+    {
+      "key": "menu.credits",
+      "value": "TWÓRCY"
+    },
+    {
+      "key": "menu.share",
+      "value": "UDOSTĘPNIJ"
+    },
+    {
+      "key": "menu.exit",
+      "value": "WYJŚCIE"
+    },
+    {
+      "key": "menu.coming_soon",
+      "value": "WKRÓTCE"
+    },
+    {
+      "key": "menu.tap_to_close",
+      "value": "Dotknij aby zamknąć"
+    },
+    {
+      "key": "options.title",
+      "value": "OPCJE"
+    },
+    {
+      "key": "options.language",
+      "value": "Język"
+    },
+    {
+      "key": "credits.body",
+      "value": "JUMPALIA2D\ndensappstudio\nStworzone w Unity"
+    },
+    {
+      "key": "share.message",
+      "value": "Gram w JUMPALIA2D!"
+    },
+    {
+      "key": "share.copied",
+      "value": "Skopiowano wiadomość:\n{0}"
+    },
+    {
+      "key": "lang.picker.title",
+      "value": "JĘZYK"
+    },
+    {
+      "key": "lang.picker.close",
+      "value": "GOTOWE"
+    }
+  ]
+}

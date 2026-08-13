@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "key": "menu.title",
+      "value": "JUMPALIA 2D"
+    },
+    {
+      "key": "menu.subtitle",
+      "value": "// ANA BİLGİSAYAR BAĞLANTISI HAZIR"
+    },
+    {
+      "key": "menu.continue",
+      "value": "DEVAM"
+    },
+    {
+      "key": "menu.start",
+      "value": "BAŞLA"
+    },
+    {
+      "key": "menu.options",
+      "value": "AYARLAR"
+    },
+    {
+      "key": "menu.credits",
+      "value": "JENERİK"
+    },
+    {
+      "key": "menu.share",
+      "value": "PAYLAŞ"
+    },
+    {
+      "key": "menu.exit",
+      "value": "ÇIKIŞ"
+    },
+    {
+      "key": "menu.coming_soon",
+      "value": "YAKINDA"
+    },
+    {
+      "key": "menu.tap_to_close",
+      "value": "Kapatmak için dokunun"
+    },
+    {
+      "key": "options.title",
+      "value": "AYARLAR"
+    },
+    {
+      "key": "options.language",
+      "value": "Dil"
+    },
+    {
+      "key": "credits.body",
+      "value": "JUMPALIA2D\ndensappstudio\nUnity ile yapıldı"
+    },
+    {
+      "key": "share.message",
+      "value": "JUMPALIA2D oynuyorum!"
+    },
+    {
+      "key": "share.copied",
+      "value": "Mesaj kopyalandı:\n{0}"
+    },
+    {
+      "key": "lang.picker.title",
+      "value": "DİL"
+    },
+    {
+      "key": "lang.picker.close",
+      "value": "TAMAM"
+    }
+  ]
+}

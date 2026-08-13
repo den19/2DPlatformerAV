@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "key": "menu.title",
+      "value": "JUMPALIA 2D"
+    },
+    {
+      "key": "menu.subtitle",
+      "value": "// СВЯЗЬ С МЕЙНФРЕЙМОМ ГОТОВА"
+    },
+    {
+      "key": "menu.continue",
+      "value": "ПРОДОЛЖИТЬ"
+    },
+    {
+      "key": "menu.start",
+      "value": "СТАРТ"
+    },
+    {
+      "key": "menu.options",
+      "value": "НАСТРОЙКИ"
+    },
+    {
+      "key": "menu.credits",
+      "value": "ТИТРЫ"
+    },
+    {
+      "key": "menu.share",
+      "value": "ПОДЕЛИТЬСЯ"
+    },
+    {
+      "key": "menu.exit",
+      "value": "ВЫХОД"
+    },
+    {
+      "key": "menu.coming_soon",
+      "value": "СКОРО"
+    },
+    {
+      "key": "menu.tap_to_close",
+      "value": "Нажмите чтобы закрыть"
+    },
+    {
+      "key": "options.title",
+      "value": "НАСТРОЙКИ"
+    },
+    {
+      "key": "options.language",
+      "value": "Язык"
+    },
+    {
+      "key": "credits.body",
+      "value": "JUMPALIA2D\ndensappstudio\nСделано на Unity"
+    },
+    {
+      "key": "share.message",
+      "value": "Я играю в JUMPALIA2D!"
+    },
+    {
+      "key": "share.copied",
+      "value": "Сообщение скопировано:\n{0}"
+    },
+    {
+      "key": "lang.picker.title",
+      "value": "ЯЗЫК"
+    },
+    {
+      "key": "lang.picker.close",
+      "value": "ГОТОВО"
+    }
+  ]
+}

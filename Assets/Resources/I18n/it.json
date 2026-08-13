@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "key": "menu.title",
+      "value": "JUMPALIA 2D"
+    },
+    {
+      "key": "menu.subtitle",
+      "value": "// COLLEGAMENTO MAINFRAME PRONTO"
+    },
+    {
+      "key": "menu.continue",
+      "value": "CONTINUA"
+    },
+    {
+      "key": "menu.start",
+      "value": "INIZIA"
+    },
+    {
+      "key": "menu.options",
+      "value": "OPZIONI"
+    },
+    {
+      "key": "menu.credits",
+      "value": "CREDITI"
+    },
+    {
+      "key": "menu.share",
+      "value": "CONDIVIDI"
+    },
+    {
+      "key": "menu.exit",
+      "value": "ESCI"
+    },
+    {
+      "key": "menu.coming_soon",
+      "value": "PROSSIMAMENTE"
+    },
+    {
+      "key": "menu.tap_to_close",
+      "value": "Tocca per chiudere"
+    },
+    {
+      "key": "options.title",
+      "value": "OPZIONI"
+    },
+    {
+      "key": "options.language",
+      "value": "Lingua"
+    },
+    {
+      "key": "credits.body",
+      "value": "JUMPALIA2D\ndensappstudio\nCreato con Unity"
+    },
+    {
+      "key": "share.message",
+      "value": "Sto giocando a JUMPALIA2D!"
+    },
+    {
+      "key": "share.copied",
+      "value": "Messaggio copiato:\n{0}"
+    },
+    {
+      "key": "lang.picker.title",
+      "value": "LINGUA"
+    },
+    {
+      "key": "lang.picker.close",
+      "value": "FATTO"
+    }
+  ]
+}

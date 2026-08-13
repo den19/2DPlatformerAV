@@ -12,7 +12,7 @@
 #   pova  -> TECNO POVA 7 Ultra 5G
 #   camon -> TECNO CAMON 20 Pro
 # Default (no -Phone/-DeviceName): try all known phones (first found wins).
-# Default APK:    {projectRoot}/com.densappstudio.platformerav.apk
+# Default APK:    {projectRoot}/com.densappstudio.jumpalia2d.apk
 
 [CmdletBinding()]
 param(
@@ -70,7 +70,7 @@ Manual steps:
 $root = Get-ProjectRoot
 
 if ([string]::IsNullOrWhiteSpace($ApkPath)) {
-    $ApkPath = Join-Path $root "com.densappstudio.platformerav.apk"
+    $ApkPath = Join-Path $root "com.densappstudio.jumpalia2d.apk"
 } elseif (-not [System.IO.Path]::IsPathRooted($ApkPath)) {
     $ApkPath = Join-Path $root $ApkPath
 }

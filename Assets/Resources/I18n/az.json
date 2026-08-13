@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "key": "menu.title",
+      "value": "JUMPALIA 2D"
+    },
+    {
+      "key": "menu.subtitle",
+      "value": "// ƏSAS ƏLAQƏ HAZIRDIR"
+    },
+    {
+      "key": "menu.continue",
+      "value": "DAVAM"
+    },
+    {
+      "key": "menu.start",
+      "value": "BAŞLA"
+    },
+    {
+      "key": "menu.options",
+      "value": "PARAMETRLƏR"
+    },
+    {
+      "key": "menu.credits",
+      "value": "TİTRLƏR"
+    },
+    {
+      "key": "menu.share",
+      "value": "PAYLAŞ"
+    },
+    {
+      "key": "menu.exit",
+      "value": "ÇIXIŞ"
+    },
+    {
+      "key": "menu.coming_soon",
+      "value": "TEZLİKDƏ"
+    },
+    {
+      "key": "menu.tap_to_close",
+      "value": "Bağlamaq üçün toxunun"
+    },
+    {
+      "key": "options.title",
+      "value": "PARAMETRLƏR"
+    },
+    {
+      "key": "options.language",
+      "value": "Dil"
+    },
+    {
+      "key": "credits.body",
+      "value": "JUMPALIA2D\ndensappstudio\nUnity ilə hazırlanıb"
+    },
+    {
+      "key": "share.message",
+      "value": "JUMPALIA2D oynayıram!"
+    },
+    {
+      "key": "share.copied",
+      "value": "Mesaj kopyalandı:\n{0}"
+    },
+    {
+      "key": "lang.picker.title",
+      "value": "DİL"
+    },
+    {
+      "key": "lang.picker.close",
+      "value": "HAZIR"
+    }
+  ]
+}

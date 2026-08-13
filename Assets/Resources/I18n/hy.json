@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "key": "menu.title",
+      "value": "JUMPALIA 2D"
+    },
+    {
+      "key": "menu.subtitle",
+      "value": "// ՀԻՄՆԱԿԱՆ ԿԱՊԸ ՊԱՏՐԱՍՏ Է"
+    },
+    {
+      "key": "menu.continue",
+      "value": "ՇԱՐՈՒՆԱԿԵԼ"
+    },
+    {
+      "key": "menu.start",
+      "value": "ՍԿՍԵԼ"
+    },
+    {
+      "key": "menu.options",
+      "value": "ԿԱՐԳԱՎՈՐՈՒՄՆԵՐ"
+    },
+    {
+      "key": "menu.credits",
+      "value": "ՏԻՏՐԵՐ"
+    },
+    {
+      "key": "menu.share",
+      "value": "ԿԻՍՎԵԼ"
+    },
+    {
+      "key": "menu.exit",
+      "value": "ԵԼՔ"
+    },
+    {
+      "key": "menu.coming_soon",
+      "value": "ՇՈՒՏՈՎ"
+    },
+    {
+      "key": "menu.tap_to_close",
+      "value": "Սեղմեք փակելու համար"
+    },
+    {
+      "key": "options.title",
+      "value": "ԿԱՐԳԱՎՈՐՈՒՄՆԵՐ"
+    },
+    {
+      "key": "options.language",
+      "value": "Լեզու"
+    },
+    {
+      "key": "credits.body",
+      "value": "JUMPALIA2D\ndensappstudio\nՊատրաստված է Unity-ով"
+    },
+    {
+      "key": "share.message",
+      "value": "Ես խաղում եմ JUMPALIA2D!"
+    },
+    {
+      "key": "share.copied",
+      "value": "Հաղորդագրությունը պատճենվել է:\n{0}"
+    },
+    {
+      "key": "lang.picker.title",
+      "value": "ԼԵԶՈՒ"
+    },
+    {
+      "key": "lang.picker.close",
+      "value": "ՊԱՏՐԱՍՏ Է"
+    }
+  ]
+}

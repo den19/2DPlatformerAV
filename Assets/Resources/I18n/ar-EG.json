@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "key": "menu.title",
+      "value": "JUMPALIA 2D"
+    },
+    {
+      "key": "menu.subtitle",
+      "value": "// رابط الحاسوب الرئيسي جاهز"
+    },
+    {
+      "key": "menu.continue",
+      "value": "متابعة"
+    },
+    {
+      "key": "menu.start",
+      "value": "ابدأ"
+    },
+    {
+      "key": "menu.options",
+      "value": "الإعدادات"
+    },
+    {
+      "key": "menu.credits",
+      "value": "فريق العمل"
+    },
+    {
+      "key": "menu.share",
+      "value": "مشاركة"
+    },
+    {
+      "key": "menu.exit",
+      "value": "خروج"
+    },
+    {
+      "key": "menu.coming_soon",
+      "value": "قريباً"
+    },
+    {
+      "key": "menu.tap_to_close",
+      "value": "اضغط للإغلاق"
+    },
+    {
+      "key": "options.title",
+      "value": "الإعدادات"
+    },
+    {
+      "key": "options.language",
+      "value": "اللغة"
+    },
+    {
+      "key": "credits.body",
+      "value": "JUMPALIA2D\ndensappstudio\nصُنع بـ Unity"
+    },
+    {
+      "key": "share.message",
+      "value": "أنا ألعب JUMPALIA2D!"
+    },
+    {
+      "key": "share.copied",
+      "value": "تم نسخ الرسالة:\n{0}"
+    },
+    {
+      "key": "lang.picker.title",
+      "value": "اللغة"
+    },
+    {
+      "key": "lang.picker.close",
+      "value": "تم"
+    }
+  ]
+}

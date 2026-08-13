@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "key": "menu.title",
+      "value": "JUMPALIA 2D"
+    },
+    {
+      "key": "menu.subtitle",
+      "value": "// СУВЯЗЬ З МЭЙНФРЭЙМАМ ГАТОВАЯ"
+    },
+    {
+      "key": "menu.continue",
+      "value": "ПРАЦЯГНУЦЬ"
+    },
+    {
+      "key": "menu.start",
+      "value": "СТАРТ"
+    },
+    {
+      "key": "menu.options",
+      "value": "НАЛАДЫ"
+    },
+    {
+      "key": "menu.credits",
+      "value": "ТЫТРЫ"
+    },
+    {
+      "key": "menu.share",
+      "value": "ПАДЗЯЛІЦЦА"
+    },
+    {
+      "key": "menu.exit",
+      "value": "ВЫХАД"
+    },
+    {
+      "key": "menu.coming_soon",
+      "value": "ХУТКА"
+    },
+    {
+      "key": "menu.tap_to_close",
+      "value": "Націсніце каб закрыць"
+    },
+    {
+      "key": "options.title",
+      "value": "НАЛАДЫ"
+    },
+    {
+      "key": "options.language",
+      "value": "Мова"
+    },
+    {
+      "key": "credits.body",
+      "value": "JUMPALIA2D\ndensappstudio\nЗроблена на Unity"
+    },
+    {
+      "key": "share.message",
+      "value": "Я гуляю ў JUMPALIA2D!"
+    },
+    {
+      "key": "share.copied",
+      "value": "Паведамленне скапіявана:\n{0}"
+    },
+    {
+      "key": "lang.picker.title",
+      "value": "МОВА"
+    },
+    {
+      "key": "lang.picker.close",
+      "value": "ГАТОВА"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "key": "menu.title",
+      "value": "JUMPALIA 2D"
+    },
+    {
+      "key": "menu.subtitle",
+      "value": "// АСЛИЯБ ГЬИКМАТ ГЬАЗУР"
+    },
+    {
+      "key": "menu.continue",
+      "value": "ТӀадегьан"
+    },
+    {
+      "key": "menu.start",
+      "value": "Байбихьи"
+    },
+    {
+      "key": "menu.options",
+      "value": "Рекъезаби"
+    },
+    {
+      "key": "menu.credits",
+      "value": "Титрал"
+    },
+    {
+      "key": "menu.share",
+      "value": "Бихьи"
+    },
+    {
+      "key": "menu.exit",
+      "value": "КъватӀи"
+    },
+    {
+      "key": "menu.coming_soon",
+      "value": "ТӀадегьан"
+    },
+    {
+      "key": "menu.tap_to_close",
+      "value": "Хвезеялъул тӀадегьан"
+    },
+    {
+      "key": "options.title",
+      "value": "Рекъезаби"
+    },
+    {
+      "key": "options.language",
+      "value": "Мацӏ"
+    },
+    {
+      "key": "credits.body",
+      "value": "JUMPALIA2D\ndensappstudio\nUnity-ялда гьабураб"
+    },
+    {
+      "key": "share.message",
+      "value": "Дун JUMPALIA2D хӀалтӀула!"
+    },
+    {
+      "key": "share.copied",
+      "value": "Хабар копи гьабуна:\n{0}"
+    },
+    {
+      "key": "lang.picker.title",
+      "value": "МАЦӏ"
+    },
+    {
+      "key": "lang.picker.close",
+      "value": "ГЬАЗУР"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "key": "menu.title",
+      "value": "JUMPALIA 2D"
+    },
+    {
+      "key": "menu.subtitle",
+      "value": "// ГОЛ ХОЛВАЛТ БЕЛН"
+    },
+    {
+      "key": "menu.continue",
+      "value": "ҮРГҮЛҖЛХ"
+    },
+    {
+      "key": "menu.start",
+      "value": "ЭКЛХ"
+    },
+    {
+      "key": "menu.options",
+      "value": "ТОХРЛҺН"
+    },
+    {
+      "key": "menu.credits",
+      "value": "КЕДҮЧНР"
+    },
+    {
+      "key": "menu.share",
+      "value": "ХУВАЛЦХ"
+    },
+    {
+      "key": "menu.exit",
+      "value": "ҺАРХ"
+    },
+    {
+      "key": "menu.coming_soon",
+      "value": "ОДТА"
+    },
+    {
+      "key": "menu.tap_to_close",
+      "value": "Хаалһин тускар дар"
+    },
+    {
+      "key": "options.title",
+      "value": "ТОХРЛҺН"
+    },
+    {
+      "key": "options.language",
+      "value": "Кел"
+    },
+    {
+      "key": "credits.body",
+      "value": "JUMPALIA2D\ndensappstudio\nUnity-һар кесн"
+    },
+    {
+      "key": "share.message",
+      "value": "Би JUMPALIA2D нааддг!"
+    },
+    {
+      "key": "share.copied",
+      "value": "Мессеҗ хуулсн:\n{0}"
+    },
+    {
+      "key": "lang.picker.title",
+      "value": "КЕЛ"
+    },
+    {
+      "key": "lang.picker.close",
+      "value": "БЕЛН"
+    }
+  ]
+}

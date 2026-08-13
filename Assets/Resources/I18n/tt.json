@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "key": "menu.title",
+      "value": "JUMPALIA 2D"
+    },
+    {
+      "key": "menu.subtitle",
+      "value": "// ТӨП ЭЛЕМТӘ ӘЗЕР"
+    },
+    {
+      "key": "menu.continue",
+      "value": "ДАВАМ ИТҮ"
+    },
+    {
+      "key": "menu.start",
+      "value": "БАШЛАУ"
+    },
+    {
+      "key": "menu.options",
+      "value": "КӨЙЛӘҮЛӘР"
+    },
+    {
+      "key": "menu.credits",
+      "value": "ТИТРЛАР"
+    },
+    {
+      "key": "menu.share",
+      "value": "УРТАКЛАШУ"
+    },
+    {
+      "key": "menu.exit",
+      "value": "ЧЫГУ"
+    },
+    {
+      "key": "menu.coming_soon",
+      "value": "ТИЗДӘН"
+    },
+    {
+      "key": "menu.tap_to_close",
+      "value": "Ябу өчен басыгыз"
+    },
+    {
+      "key": "options.title",
+      "value": "КӨЙЛӘҮЛӘР"
+    },
+    {
+      "key": "options.language",
+      "value": "Тел"
+    },
+    {
+      "key": "credits.body",
+      "value": "JUMPALIA2D\ndensappstudio\nUnity белән ясалган"
+    },
+    {
+      "key": "share.message",
+      "value": "Мин JUMPALIA2D уйныйм!"
+    },
+    {
+      "key": "share.copied",
+      "value": "Хәбәр күчереп алынды:\n{0}"
+    },
+    {
+      "key": "lang.picker.title",
+      "value": "ТЕЛ"
+    },
+    {
+      "key": "lang.picker.close",
+      "value": "ӘЗЕР"
+    }
+  ]
+}

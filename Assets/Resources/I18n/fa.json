@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "key": "menu.title",
+      "value": "JUMPALIA 2D"
+    },
+    {
+      "key": "menu.subtitle",
+      "value": "// پیوند مین‌فریم آماده است"
+    },
+    {
+      "key": "menu.continue",
+      "value": "ادامه"
+    },
+    {
+      "key": "menu.start",
+      "value": "شروع"
+    },
+    {
+      "key": "menu.options",
+      "value": "تنظیمات"
+    },
+    {
+      "key": "menu.credits",
+      "value": "دست‌اندرکاران"
+    },
+    {
+      "key": "menu.share",
+      "value": "اشتراک‌گذاری"
+    },
+    {
+      "key": "menu.exit",
+      "value": "خروج"
+    },
+    {
+      "key": "menu.coming_soon",
+      "value": "به‌زودی"
+    },
+    {
+      "key": "menu.tap_to_close",
+      "value": "برای بستن ضربه بزنید"
+    },
+    {
+      "key": "options.title",
+      "value": "تنظیمات"
+    },
+    {
+      "key": "options.language",
+      "value": "زبان"
+    },
+    {
+      "key": "credits.body",
+      "value": "JUMPALIA2D\ndensappstudio\nساخته‌شده با Unity"
+    },
+    {
+      "key": "share.message",
+      "value": "دارم JUMPALIA2D بازی می‌کنم!"
+    },
+    {
+      "key": "share.copied",
+      "value": "پیام کپی شد:\n{0}"
+    },
+    {
+      "key": "lang.picker.title",
+      "value": "زبان"
+    },
+    {
+      "key": "lang.picker.close",
+      "value": "تمام"
+    }
+  ]
+}

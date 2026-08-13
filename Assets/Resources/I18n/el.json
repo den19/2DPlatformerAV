@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "key": "menu.title",
+      "value": "JUMPALIA 2D"
+    },
+    {
+      "key": "menu.subtitle",
+      "value": "// ΣΥΝΔΕΣΗ MAINFRAME ΕΤΟΙΜΗ"
+    },
+    {
+      "key": "menu.continue",
+      "value": "ΣΥΝΕΧΕΙΑ"
+    },
+    {
+      "key": "menu.start",
+      "value": "ΕΝΑΡΞΗ"
+    },
+    {
+      "key": "menu.options",
+      "value": "ΕΠΙΛΟΓΕΣ"
+    },
+    {
+      "key": "menu.credits",
+      "value": "ΣΥΝΤΕΛΕΣΤΕΣ"
+    },
+    {
+      "key": "menu.share",
+      "value": "ΚΟΙΝΟΠΟΙΗΣΗ"
+    },
+    {
+      "key": "menu.exit",
+      "value": "ΕΞΟΔΟΣ"
+    },
+    {
+      "key": "menu.coming_soon",
+      "value": "ΣΥΝΤΟΜΑ"
+    },
+    {
+      "key": "menu.tap_to_close",
+      "value": "Πατήστε για κλείσιμο"
+    },
+    {
+      "key": "options.title",
+      "value": "ΕΠΙΛΟΓΕΣ"
+    },
+    {
+      "key": "options.language",
+      "value": "Γλώσσα"
+    },
+    {
+      "key": "credits.body",
+      "value": "JUMPALIA2D\ndensappstudio\nΦτιαγμένο με Unity"
+    },
+    {
+      "key": "share.message",
+      "value": "Παίζω JUMPALIA2D!"
+    },
+    {
+      "key": "share.copied",
+      "value": "Το μήνυμα αντιγράφηκε:\n{0}"
+    },
+    {
+      "key": "lang.picker.title",
+      "value": "ΓΛΩΣΣΑ"
+    },
+    {
+      "key": "lang.picker.close",
+      "value": "ΕΤΟΙΜΟ"
+    }
+  ]
+}

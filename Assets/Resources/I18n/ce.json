@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "key": "menu.title",
+      "value": "JUMPALIA 2D"
+    },
+    {
+      "key": "menu.subtitle",
+      "value": "// КОЬРТА ЗӀЕ КЕЧДИНА"
+    },
+    {
+      "key": "menu.continue",
+      "value": "КХАДӀА"
+    },
+    {
+      "key": "menu.start",
+      "value": "ДӀАДОЛАР"
+    },
+    {
+      "key": "menu.options",
+      "value": "НХАЙ"
+    },
+    {
+      "key": "menu.credits",
+      "value": "ТИТРАШ"
+    },
+    {
+      "key": "menu.share",
+      "value": "ДЕКЪАДАР"
+    },
+    {
+      "key": "menu.exit",
+      "value": "АРАВАЛАР"
+    },
+    {
+      "key": "menu.coming_soon",
+      "value": "СИХА"
+    },
+    {
+      "key": "menu.tap_to_close",
+      "value": "ДӀакъовлан тоӀа"
+    },
+    {
+      "key": "options.title",
+      "value": "НХАЙ"
+    },
+    {
+      "key": "options.language",
+      "value": "Мотт"
+    },
+    {
+      "key": "credits.body",
+      "value": "JUMPALIA2D\ndensappstudio\nUnity тӀехь дина"
+    },
+    {
+      "key": "share.message",
+      "value": "Со ловзу JUMPALIA2D!"
+    },
+    {
+      "key": "share.copied",
+      "value": "Хаам копи йина:\n{0}"
+    },
+    {
+      "key": "lang.picker.title",
+      "value": "МОТТ"
+    },
+    {
+      "key": "lang.picker.close",
+      "value": "КИЙЧА"
+    }
+  ]
+}
