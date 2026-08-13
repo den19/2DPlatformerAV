@@ -23,6 +23,10 @@ namespace Platformer.Gameplay
             if (victoryZone != null)
                 victoryZone.PlayConfetti();
 
+            var companion = UnityEngine.Object.FindAnyObjectByType<LevelEndCompanion>();
+            if (companion != null)
+                companion.PlayMeeting();
+
             if (LevelProgression.IsCampaignLevel(SceneManager.GetActiveScene().name))
                 Simulation.Schedule<LoadNextLevel>(2.5f);
         }
