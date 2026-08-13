@@ -67,6 +67,14 @@
     {
       "key": "lang.picker.close",
       "value": "TAYYOR"
+    },
+    {
+      "key": "level.intro.word",
+      "value": "BOSQICH"
+    },
+    {
+      "key": "level.intro.ready",
+      "value": "TAYYOR BO‘LING"
     }
   ]
 }

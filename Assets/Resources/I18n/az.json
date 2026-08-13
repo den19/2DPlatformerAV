@@ -67,6 +67,14 @@
     {
       "key": "lang.picker.close",
       "value": "HAZIR"
+    },
+    {
+      "key": "level.intro.word",
+      "value": "SƏVİYYƏ"
+    },
+    {
+      "key": "level.intro.ready",
+      "value": "HAZIR OL"
     }
   ]
 }

@@ -67,6 +67,14 @@
     {
       "key": "lang.picker.close",
       "value": "تم"
+    },
+    {
+      "key": "level.intro.word",
+      "value": "المستوى"
+    },
+    {
+      "key": "level.intro.ready",
+      "value": "استعد"
     }
   ]
 }

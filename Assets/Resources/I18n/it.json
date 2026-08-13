@@ -67,6 +67,14 @@
     {
       "key": "lang.picker.close",
       "value": "FATTO"
+    },
+    {
+      "key": "level.intro.word",
+      "value": "LIVELLO"
+    },
+    {
+      "key": "level.intro.ready",
+      "value": "PREPARATI"
     }
   ]
 }

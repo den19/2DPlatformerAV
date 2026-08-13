@@ -67,6 +67,14 @@
     {
       "key": "lang.picker.close",
       "value": "ГАТОВА"
+    },
+    {
+      "key": "level.intro.word",
+      "value": "УЗРОВЕНЬ"
+    },
+    {
+      "key": "level.intro.ready",
+      "value": "ПРЫГАХТУЙЦЕСЯ"
     }
   ]
 }

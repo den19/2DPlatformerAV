@@ -67,6 +67,14 @@
     {
       "key": "lang.picker.close",
       "value": "DONE"
+    },
+    {
+      "key": "level.intro.word",
+      "value": "LEVEL"
+    },
+    {
+      "key": "level.intro.ready",
+      "value": "GET READY"
     }
   ]
 }

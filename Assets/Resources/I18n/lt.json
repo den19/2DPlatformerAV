@@ -67,6 +67,14 @@
     {
       "key": "lang.picker.close",
       "value": "ATLIKTA"
+    },
+    {
+      "key": "level.intro.word",
+      "value": "LYGIS"
+    },
+    {
+      "key": "level.intro.ready",
+      "value": "PASIRUOŠKITE"
     }
   ]
 }

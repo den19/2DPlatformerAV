@@ -67,6 +67,14 @@
     {
       "key": "lang.picker.close",
       "value": "GOTOWE"
+    },
+    {
+      "key": "level.intro.word",
+      "value": "POZIOM"
+    },
+    {
+      "key": "level.intro.ready",
+      "value": "PRZYGOTUJ SIĘ"
     }
   ]
 }

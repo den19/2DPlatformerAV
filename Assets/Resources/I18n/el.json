@@ -67,6 +67,14 @@
     {
       "key": "lang.picker.close",
       "value": "ΕΤΟΙΜΟ"
+    },
+    {
+      "key": "level.intro.word",
+      "value": "ΕΠΙΠΕΔΟ"
+    },
+    {
+      "key": "level.intro.ready",
+      "value": "ΕΤΟΙΜΟΙ"
     }
   ]
 }

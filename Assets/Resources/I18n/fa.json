@@ -67,6 +67,14 @@
     {
       "key": "lang.picker.close",
       "value": "تمام"
+    },
+    {
+      "key": "level.intro.word",
+      "value": "مرحله"
+    },
+    {
+      "key": "level.intro.ready",
+      "value": "آماده شوید"
     }
   ]
 }

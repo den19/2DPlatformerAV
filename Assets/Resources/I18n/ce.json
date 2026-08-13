@@ -67,6 +67,14 @@
     {
       "key": "lang.picker.close",
       "value": "КИЙЧА"
+    },
+    {
+      "key": "level.intro.word",
+      "value": "ТІЕ"
+    },
+    {
+      "key": "level.intro.ready",
+      "value": "КЕЧЛО"
     }
   ]
 }

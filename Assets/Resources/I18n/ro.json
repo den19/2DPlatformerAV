@@ -67,6 +67,14 @@
     {
       "key": "lang.picker.close",
       "value": "GATA"
+    },
+    {
+      "key": "level.intro.word",
+      "value": "NIVEL"
+    },
+    {
+      "key": "level.intro.ready",
+      "value": "PREGĂTEȘTE-TE"
     }
   ]
 }

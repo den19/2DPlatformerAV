@@ -67,6 +67,14 @@
     {
       "key": "lang.picker.close",
       "value": "VALMIS"
+    },
+    {
+      "key": "level.intro.word",
+      "value": "TASE"
+    },
+    {
+      "key": "level.intro.ready",
+      "value": "OLE VALMIS"
     }
   ]
 }

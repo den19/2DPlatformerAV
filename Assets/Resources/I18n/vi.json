@@ -67,6 +67,14 @@
     {
       "key": "lang.picker.close",
       "value": "XONG"
+    },
+    {
+      "key": "level.intro.word",
+      "value": "MÀN"
+    },
+    {
+      "key": "level.intro.ready",
+      "value": "SẴN SÀNG"
     }
   ]
 }

@@ -67,6 +67,14 @@
     {
       "key": "lang.picker.close",
       "value": "ՊԱՏՐԱՍՏ Է"
+    },
+    {
+      "key": "level.intro.word",
+      "value": "ՄԱԿԱՐԴԱԿ"
+    },
+    {
+      "key": "level.intro.ready",
+      "value": "ՊԱՏՐԱՍՏՎԵՔ"
     }
   ]
 }

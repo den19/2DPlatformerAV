@@ -67,6 +67,14 @@
     {
       "key": "lang.picker.close",
       "value": "БЕЛН"
+    },
+    {
+      "key": "level.intro.word",
+      "value": "ТҮВШН"
+    },
+    {
+      "key": "level.intro.ready",
+      "value": "БЕЛДНТН"
     }
   ]
 }

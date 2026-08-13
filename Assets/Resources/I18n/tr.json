@@ -67,6 +67,14 @@
     {
       "key": "lang.picker.close",
       "value": "TAMAM"
+    },
+    {
+      "key": "level.intro.word",
+      "value": "SEVİYE"
+    },
+    {
+      "key": "level.intro.ready",
+      "value": "HAZIR OL"
     }
   ]
 }

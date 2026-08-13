@@ -67,6 +67,14 @@
     {
       "key": "lang.picker.close",
       "value": "ӘЗЕР"
+    },
+    {
+      "key": "level.intro.word",
+      "value": "ДӘРӘҖӘ"
+    },
+    {
+      "key": "level.intro.ready",
+      "value": "ӘЗЕРЛӘНЕГЕЗ"
     }
   ]
 }

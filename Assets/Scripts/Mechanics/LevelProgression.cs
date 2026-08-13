@@ -34,12 +34,24 @@ namespace Platformer.Mechanics
 
         public static bool IsCampaignLevel(string sceneName)
         {
+            return NumberOf(sceneName) > 0;
+        }
+
+        /// <summary>
+        /// 1-based campaign index, or 0 if the scene is not a campaign level.
+        /// </summary>
+        public static int NumberOf(string sceneName)
+        {
+            if (string.IsNullOrEmpty(sceneName))
+                return 0;
+
             for (int i = 0; i < Levels.Length; i++)
             {
                 if (Levels[i] == sceneName)
-                    return true;
+                    return i + 1;
             }
-            return false;
+
+            return 0;
         }
     }
 }

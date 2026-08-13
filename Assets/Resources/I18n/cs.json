@@ -67,6 +67,14 @@
     {
       "key": "lang.picker.close",
       "value": "HOTOVO"
+    },
+    {
+      "key": "level.intro.word",
+      "value": "ÚROVEŇ"
+    },
+    {
+      "key": "level.intro.ready",
+      "value": "PŘIPRAVTE SE"
     }
   ]
 }

@@ -67,6 +67,14 @@
     {
       "key": "lang.picker.close",
       "value": "ГОТОВО"
+    },
+    {
+      "key": "level.intro.word",
+      "value": "УРОВЕНЬ"
+    },
+    {
+      "key": "level.intro.ready",
+      "value": "ПРИГОТОВЬТЕСЬ"
     }
   ]
 }

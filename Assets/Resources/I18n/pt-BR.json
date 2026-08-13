@@ -67,6 +67,14 @@
     {
       "key": "lang.picker.close",
       "value": "PRONTO"
+    },
+    {
+      "key": "level.intro.word",
+      "value": "NÍVEL"
+    },
+    {
+      "key": "level.intro.ready",
+      "value": "PREPARE-SE"
     }
   ]
 }

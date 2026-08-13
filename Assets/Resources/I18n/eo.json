@@ -67,6 +67,14 @@
     {
       "key": "lang.picker.close",
       "value": "FINITE"
+    },
+    {
+      "key": "level.intro.word",
+      "value": "NIVELO"
+    },
+    {
+      "key": "level.intro.ready",
+      "value": "PRETIĜU"
     }
   ]
 }

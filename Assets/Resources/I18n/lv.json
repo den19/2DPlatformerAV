@@ -67,6 +67,14 @@
     {
       "key": "lang.picker.close",
       "value": "GATAVS"
+    },
+    {
+      "key": "level.intro.word",
+      "value": "LĪMENIS"
+    },
+    {
+      "key": "level.intro.ready",
+      "value": "SAGATAVOJIES"
     }
   ]
 }

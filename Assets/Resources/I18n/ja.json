@@ -67,6 +67,14 @@
     {
       "key": "lang.picker.close",
       "value": "完了"
+    },
+    {
+      "key": "level.intro.word",
+      "value": "レベル"
+    },
+    {
+      "key": "level.intro.ready",
+      "value": "準備して"
     }
   ]
 }

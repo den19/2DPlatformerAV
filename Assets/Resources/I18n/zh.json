@@ -67,6 +67,14 @@
     {
       "key": "lang.picker.close",
       "value": "完成"
+    },
+    {
+      "key": "level.intro.word",
+      "value": "关卡"
+    },
+    {
+      "key": "level.intro.ready",
+      "value": "准备好"
     }
   ]
 }
