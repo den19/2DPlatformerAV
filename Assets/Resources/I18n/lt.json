@@ -2,11 +2,11 @@
   "entries": [
     {
       "key": "menu.title",
-      "value": "JUMPALIA 2D"
+      "value": "JAMPALIA 2D VEA"
     },
     {
       "key": "menu.subtitle",
-      "value": "// PAGRINDINIO KOMPIUTERIO RYŠYS PARUOŠTAS"
+      "value": "// ŠOKITE SU MALONUMU"
     },
     {
       "key": "menu.continue",
@@ -50,11 +50,11 @@
     },
     {
       "key": "credits.body",
-      "value": "JUMPALIA2D\ndensappstudio\nSukurta su Unity"
+      "value": "JAMPALIA 2D VEA\ndensappstudio\nSukurta su Unity"
     },
     {
       "key": "share.message",
-      "value": "Žaidžiu JUMPALIA2D!"
+      "value": "Žaidžiu JAMPALIA 2D VEA!"
     },
     {
       "key": "share.copied",

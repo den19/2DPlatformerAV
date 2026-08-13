@@ -2,11 +2,11 @@
   "entries": [
     {
       "key": "menu.title",
-      "value": "JUMPALIA 2D"
+      "value": "JAMPALIA 2D VEA"
     },
     {
       "key": "menu.subtitle",
-      "value": "// COLLEGAMENTO MAINFRAME PRONTO"
+      "value": "// SALTA CON PIACERE"
     },
     {
       "key": "menu.continue",
@@ -50,11 +50,11 @@
     },
     {
       "key": "credits.body",
-      "value": "JUMPALIA2D\ndensappstudio\nCreato con Unity"
+      "value": "JAMPALIA 2D VEA\ndensappstudio\nCreato con Unity"
     },
     {
       "key": "share.message",
-      "value": "Sto giocando a JUMPALIA2D!"
+      "value": "Sto giocando a JAMPALIA 2D VEA!"
     },
     {
       "key": "share.copied",

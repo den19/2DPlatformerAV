@@ -3,7 +3,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.TextCore.LowLevel;
 
-namespace Jumpalia2D.I18n
+namespace Jumpalia2DVEA.I18n
 {
     /// <summary>
     /// Lazily builds dynamic TMP font assets from Noto TTF sources.

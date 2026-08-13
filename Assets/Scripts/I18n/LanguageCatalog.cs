@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-namespace Jumpalia2D.I18n
+namespace Jumpalia2DVEA.I18n
 {
     public enum ScriptFamily
     {

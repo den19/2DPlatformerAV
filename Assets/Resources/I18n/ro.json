@@ -2,11 +2,11 @@
   "entries": [
     {
       "key": "menu.title",
-      "value": "JUMPALIA 2D"
+      "value": "JAMPALIA 2D VEA"
     },
     {
       "key": "menu.subtitle",
-      "value": "// LEGĂTURA MAINFRAME ESTE GATA"
+      "value": "// SĂRIȚI CU PLĂCERE"
     },
     {
       "key": "menu.continue",
@@ -50,11 +50,11 @@
     },
     {
       "key": "credits.body",
-      "value": "JUMPALIA2D\ndensappstudio\nCreat cu Unity"
+      "value": "JAMPALIA 2D VEA\ndensappstudio\nCreat cu Unity"
     },
     {
       "key": "share.message",
-      "value": "Joc JUMPALIA2D!"
+      "value": "Joc JAMPALIA 2D VEA!"
     },
     {
       "key": "share.copied",

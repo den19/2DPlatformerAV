@@ -2,11 +2,11 @@
   "entries": [
     {
       "key": "menu.title",
-      "value": "JUMPALIA 2D"
+      "value": "JAMPALIA 2D VEA"
     },
     {
       "key": "menu.subtitle",
-      "value": "// GALVENĀ DATORA SAVIENOJUMS GATAVS"
+      "value": "// LĒCIET AR PRIEKU"
     },
     {
       "key": "menu.continue",
@@ -50,11 +50,11 @@
     },
     {
       "key": "credits.body",
-      "value": "JUMPALIA2D\ndensappstudio\nIzveidots ar Unity"
+      "value": "JAMPALIA 2D VEA\ndensappstudio\nIzveidots ar Unity"
     },
     {
       "key": "share.message",
-      "value": "Es spēlēju JUMPALIA2D!"
+      "value": "Es spēlēju JAMPALIA 2D VEA!"
     },
     {
       "key": "share.copied",

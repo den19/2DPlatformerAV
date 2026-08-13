@@ -2,11 +2,11 @@
   "entries": [
     {
       "key": "menu.title",
-      "value": "JUMPALIA 2D"
+      "value": "JAMPALIA 2D VEA"
     },
     {
       "key": "menu.subtitle",
-      "value": "// ĈEFFRAMA LIGO PRETA"
+      "value": "// SALTU KUN PLEZURO"
     },
     {
       "key": "menu.continue",
@@ -50,11 +50,11 @@
     },
     {
       "key": "credits.body",
-      "value": "JUMPALIA2D\ndensappstudio\nFarita per Unity"
+      "value": "JAMPALIA 2D VEA\ndensappstudio\nFarita per Unity"
     },
     {
       "key": "share.message",
-      "value": "Mi ludas JUMPALIA2D!"
+      "value": "Mi ludas JAMPALIA 2D VEA!"
     },
     {
       "key": "share.copied",

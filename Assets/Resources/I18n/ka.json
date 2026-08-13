@@ -2,11 +2,11 @@
   "entries": [
     {
       "key": "menu.title",
-      "value": "JUMPALIA 2D"
+      "value": "JAMPALIA 2D VEA"
     },
     {
       "key": "menu.subtitle",
-      "value": "// ძირითადი კავშირი მზადაა"
+      "value": "// იხტუნეთ სიამოვნებით"
     },
     {
       "key": "menu.continue",
@@ -50,11 +50,11 @@
     },
     {
       "key": "credits.body",
-      "value": "JUMPALIA2D\ndensappstudio\nშექმნილია Unity-ით"
+      "value": "JAMPALIA 2D VEA\ndensappstudio\nშექმნილია Unity-ით"
     },
     {
       "key": "share.message",
-      "value": "ვთამაშობ JUMPALIA2D!"
+      "value": "ვთამაშობ JAMPALIA 2D VEA!"
     },
     {
       "key": "share.copied",

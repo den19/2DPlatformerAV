@@ -2,11 +2,11 @@
   "entries": [
     {
       "key": "menu.title",
-      "value": "JUMPALIA 2D"
+      "value": "JAMPALIA 2D VEA"
     },
     {
       "key": "menu.subtitle",
-      "value": "// メインフレーム接続準備完了"
+      "value": "// 楽しくジャンプ"
     },
     {
       "key": "menu.continue",
@@ -50,11 +50,11 @@
     },
     {
       "key": "credits.body",
-      "value": "JUMPALIA2D\ndensappstudio\nUnityで制作"
+      "value": "JAMPALIA 2D VEA\ndensappstudio\nUnityで制作"
     },
     {
       "key": "share.message",
-      "value": "JUMPALIA2Dをプレイ中！"
+      "value": "JAMPALIA 2D VEAをプレイ中！"
     },
     {
       "key": "share.copied",

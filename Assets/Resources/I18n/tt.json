@@ -2,11 +2,11 @@
   "entries": [
     {
       "key": "menu.title",
-      "value": "JUMPALIA 2D"
+      "value": "JAMPALIA 2D VEA"
     },
     {
       "key": "menu.subtitle",
-      "value": "// ТӨП ЭЛЕМТӘ ӘЗЕР"
+      "value": "// РӘХӘТЛӘНЕП СИКЕРЕГЕЗ"
     },
     {
       "key": "menu.continue",
@@ -50,11 +50,11 @@
     },
     {
       "key": "credits.body",
-      "value": "JUMPALIA2D\ndensappstudio\nUnity белән ясалган"
+      "value": "JAMPALIA 2D VEA\ndensappstudio\nUnity белән ясалган"
     },
     {
       "key": "share.message",
-      "value": "Мин JUMPALIA2D уйныйм!"
+      "value": "Мин JAMPALIA 2D VEA уйныйм!"
     },
     {
       "key": "share.copied",

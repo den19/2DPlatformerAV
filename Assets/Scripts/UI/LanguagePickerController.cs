@@ -1,4 +1,4 @@
-using Jumpalia2D.I18n;
+using Jumpalia2DVEA.I18n;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;

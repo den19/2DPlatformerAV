@@ -2,11 +2,11 @@
   "entries": [
     {
       "key": "menu.title",
-      "value": "JUMPALIA 2D"
+      "value": "JAMPALIA 2D VEA"
     },
     {
       "key": "menu.subtitle",
-      "value": "// ЗВʼЯЗОК З МЕЙНФРЕЙМОМ ГОТОВИЙ"
+      "value": "// СТРИБАЙТЕ ІЗ ЗАДОВОЛЕННЯМ"
     },
     {
       "key": "menu.continue",
@@ -50,11 +50,11 @@
     },
     {
       "key": "credits.body",
-      "value": "JUMPALIA2D\ndensappstudio\nЗроблено на Unity"
+      "value": "JAMPALIA 2D VEA\ndensappstudio\nЗроблено на Unity"
     },
     {
       "key": "share.message",
-      "value": "Я граю в JUMPALIA2D!"
+      "value": "Я граю в JAMPALIA 2D VEA!"
     },
     {
       "key": "share.copied",

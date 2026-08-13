@@ -2,11 +2,11 @@
   "entries": [
     {
       "key": "menu.title",
-      "value": "JUMPALIA 2D"
+      "value": "JAMPALIA 2D VEA"
     },
     {
       "key": "menu.subtitle",
-      "value": "// ANA BİLGİSAYAR BAĞLANTISI HAZIR"
+      "value": "// KEYİFLE ZIPLAYIN"
     },
     {
       "key": "menu.continue",
@@ -50,11 +50,11 @@
     },
     {
       "key": "credits.body",
-      "value": "JUMPALIA2D\ndensappstudio\nUnity ile yapıldı"
+      "value": "JAMPALIA 2D VEA\ndensappstudio\nUnity ile yapıldı"
     },
     {
       "key": "share.message",
-      "value": "JUMPALIA2D oynuyorum!"
+      "value": "JAMPALIA 2D VEA oynuyorum!"
     },
     {
       "key": "share.copied",

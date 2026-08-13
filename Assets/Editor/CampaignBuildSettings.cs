@@ -3,7 +3,7 @@ using System.IO;
 using UnityEditor;
 using UnityEngine;
 
-namespace Jumpalia2D.Editor
+namespace Jumpalia2DVEA.Editor
 {
     /// <summary>
     /// Keeps MainMenu + Level1..Level7 in Editor Build Settings / shared scene list.
@@ -19,7 +19,7 @@ namespace Jumpalia2D.Editor
             EditorApplication.delayCall += SyncSilent;
         }
 
-        [MenuItem("JUMPALIA2D/Sync Campaign Build Settings")]
+        [MenuItem("JAMPALIA2DVEA/Sync Campaign Build Settings")]
         public static void SyncFromMenu()
         {
             Sync(log: true);

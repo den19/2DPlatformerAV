@@ -2,11 +2,11 @@
   "entries": [
     {
       "key": "menu.title",
-      "value": "JUMPALIA 2D"
+      "value": "JAMPALIA 2D VEA"
     },
     {
       "key": "menu.subtitle",
-      "value": "// 主机链路已就绪"
+      "value": "// 尽情跳跃"
     },
     {
       "key": "menu.continue",
@@ -50,11 +50,11 @@
     },
     {
       "key": "credits.body",
-      "value": "JUMPALIA2D\ndensappstudio\n使用 Unity 制作"
+      "value": "JAMPALIA 2D VEA\ndensappstudio\n使用 Unity 制作"
     },
     {
       "key": "share.message",
-      "value": "我在玩 JUMPALIA2D！"
+      "value": "我在玩 JAMPALIA 2D VEA！"
     },
     {
       "key": "share.copied",

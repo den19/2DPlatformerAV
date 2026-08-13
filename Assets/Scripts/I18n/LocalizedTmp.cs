@@ -1,7 +1,7 @@
 using TMPro;
 using UnityEngine;
 
-namespace Jumpalia2D.I18n
+namespace Jumpalia2DVEA.I18n
 {
     /// <summary>
     /// Binds a TMP label to a localization key and refreshes on language change.

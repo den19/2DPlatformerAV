@@ -1,4 +1,4 @@
-# Release build: com.densappstudio.jumpalia2d.apk in the project root.
+# Release build: com.densappstudio.jampalia2dvea.apk in the project root.
 # - Bumps Version patch + Bundle Version Code (inside Unity)
 # - Signs with C:/git/cloud/den.kolesov..keystore alias main
 # Usage (Unity Editor must be CLOSED):
@@ -94,9 +94,9 @@ Or set env ANDROID_KEYSTORE_PASS.
 
 $root = Get-ProjectRoot
 $unity = Resolve-UnityEditor -Preferred $UnityPath -Root $root
-$apkPath = Join-Path $root "com.densappstudio.jumpalia2d.apk"
+$apkPath = Join-Path $root "com.densappstudio.jampalia2dvea.apk"
 $logPath = Join-Path $root "build_apk.log"
-$method = "Jumpalia2D.Editor.AndroidApkBuilder.BuildFromBatch"
+$method = "Jumpalia2DVEA.Editor.AndroidApkBuilder.BuildFromBatch"
 
 Write-Host "Project: $root"
 Write-Host "Unity:   $unity"

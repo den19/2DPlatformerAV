@@ -3,7 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Jumpalia2D.I18n
+namespace Jumpalia2DVEA.I18n
 {
     /// <summary>
     /// Lightweight JSON string table loader. Missing keys fall back to Russian, then the key itself.

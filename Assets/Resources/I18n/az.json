@@ -2,11 +2,11 @@
   "entries": [
     {
       "key": "menu.title",
-      "value": "JUMPALIA 2D"
+      "value": "JAMPALIA 2D VEA"
     },
     {
       "key": "menu.subtitle",
-      "value": "// ƏSAS ƏLAQƏ HAZIRDIR"
+      "value": "// ZÖVQLƏ TULLANIN"
     },
     {
       "key": "menu.continue",
@@ -50,11 +50,11 @@
     },
     {
       "key": "credits.body",
-      "value": "JUMPALIA2D\ndensappstudio\nUnity ilə hazırlanıb"
+      "value": "JAMPALIA 2D VEA\ndensappstudio\nUnity ilə hazırlanıb"
     },
     {
       "key": "share.message",
-      "value": "JUMPALIA2D oynayıram!"
+      "value": "JAMPALIA 2D VEA oynayıram!"
     },
     {
       "key": "share.copied",

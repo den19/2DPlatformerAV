@@ -2,11 +2,11 @@
   "entries": [
     {
       "key": "menu.title",
-      "value": "JUMPALIA 2D"
+      "value": "JAMPALIA 2D VEA"
     },
     {
       "key": "menu.subtitle",
-      "value": "// MAINFRAME ÜHENDUS VALMIS"
+      "value": "// HÜPPAKE MÕNUGA"
     },
     {
       "key": "menu.continue",
@@ -50,11 +50,11 @@
     },
     {
       "key": "credits.body",
-      "value": "JUMPALIA2D\ndensappstudio\nTehtud Unityga"
+      "value": "JAMPALIA 2D VEA\ndensappstudio\nTehtud Unityga"
     },
     {
       "key": "share.message",
-      "value": "Mängin JUMPALIA2D!"
+      "value": "Mängin JAMPALIA 2D VEA!"
     },
     {
       "key": "share.copied",

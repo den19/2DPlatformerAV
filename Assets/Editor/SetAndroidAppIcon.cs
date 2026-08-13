@@ -12,7 +12,7 @@ public static class SetAndroidAppIcon
     const string BackgroundPath = "Assets/Art/AppIcon/AppIconBackground.png";
     const string ForegroundPath = "Assets/Art/AppIcon/AppIconForeground.png";
     const string FullPath = "Assets/Art/AppIcon/AppIcon.png";
-    const string AppliedKey = "JUMPALIA2D.AndroidAppIconApplied";
+    const string AppliedKey = "JAMPALIA2DVEA.AndroidAppIconApplied";
 
     [InitializeOnLoadMethod]
     static void AutoApplyOnce()

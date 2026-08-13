@@ -2,11 +2,11 @@
   "entries": [
     {
       "key": "menu.title",
-      "value": "JUMPALIA 2D"
+      "value": "JAMPALIA 2D VEA"
     },
     {
       "key": "menu.subtitle",
-      "value": "// رابط الحاسوب الرئيسي جاهز"
+      "value": "// اقفزوا بمتعة"
     },
     {
       "key": "menu.continue",
@@ -50,11 +50,11 @@
     },
     {
       "key": "credits.body",
-      "value": "JUMPALIA2D\ndensappstudio\nصُنع بـ Unity"
+      "value": "JAMPALIA 2D VEA\ndensappstudio\nصُنع بـ Unity"
     },
     {
       "key": "share.message",
-      "value": "أنا ألعب JUMPALIA2D!"
+      "value": "أنا ألعب JAMPALIA 2D VEA!"
     },
     {
       "key": "share.copied",

@@ -2,11 +2,11 @@
   "entries": [
     {
       "key": "menu.title",
-      "value": "JUMPALIA 2D"
+      "value": "JAMPALIA 2D VEA"
     },
     {
       "key": "menu.subtitle",
-      "value": "// КОЬРТА ЗӀЕ КЕЧДИНА"
+      "value": "// ХЬЕХАШ ХЬОВСА"
     },
     {
       "key": "menu.continue",
@@ -50,11 +50,11 @@
     },
     {
       "key": "credits.body",
-      "value": "JUMPALIA2D\ndensappstudio\nUnity тӀехь дина"
+      "value": "JAMPALIA 2D VEA\ndensappstudio\nUnity тӀехь дина"
     },
     {
       "key": "share.message",
-      "value": "Со ловзу JUMPALIA2D!"
+      "value": "Со ловзу JAMPALIA 2D VEA!"
     },
     {
       "key": "share.copied",

@@ -2,11 +2,11 @@
   "entries": [
     {
       "key": "menu.title",
-      "value": "JUMPALIA 2D"
+      "value": "JAMPALIA 2D VEA"
     },
     {
       "key": "menu.subtitle",
-      "value": "// ՀԻՄՆԱԿԱՆ ԿԱՊԸ ՊԱՏՐԱՍՏ Է"
+      "value": "// ՑԱՏԿԵՔ ՀԱՃՈՒՅՔՈՎ"
     },
     {
       "key": "menu.continue",
@@ -50,11 +50,11 @@
     },
     {
       "key": "credits.body",
-      "value": "JUMPALIA2D\ndensappstudio\nՊատրաստված է Unity-ով"
+      "value": "JAMPALIA 2D VEA\ndensappstudio\nՊատրաստված է Unity-ով"
     },
     {
       "key": "share.message",
-      "value": "Ես խաղում եմ JUMPALIA2D!"
+      "value": "Ես խաղում եմ JAMPALIA 2D VEA!"
     },
     {
       "key": "share.copied",

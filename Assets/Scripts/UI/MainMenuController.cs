@@ -1,4 +1,4 @@
-using Jumpalia2D.I18n;
+using Jumpalia2DVEA.I18n;
 using Platformer.Mechanics;
 using TMPro;
 using UnityEngine;
@@ -111,13 +111,13 @@ namespace Platformer.UI
             var loc = LocalizationService.Instance;
             ShowStub(
                 loc != null ? loc.Get("menu.credits") : "CREDITS",
-                loc != null ? loc.Get("credits.body") : "JUMPALIA2D\ndensappstudio\nMade with Unity");
+                loc != null ? loc.Get("credits.body") : "JAMPALIA 2D VEA\ndensappstudio\nMade with Unity");
         }
 
         public void OnShare()
         {
             var loc = LocalizationService.Instance;
-            string message = loc != null ? loc.Get("share.message") : "I'm playing JUMPALIA2D!";
+            string message = loc != null ? loc.Get("share.message") : "I'm playing JAMPALIA 2D VEA!";
             string shareTitle = loc != null ? loc.Get("menu.share") : "Share";
 #if UNITY_ANDROID && !UNITY_EDITOR
             try

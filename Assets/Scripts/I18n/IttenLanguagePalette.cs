@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Jumpalia2D.I18n
+namespace Jumpalia2DVEA.I18n
 {
     /// <summary>
     /// High-contrast Itten-inspired palette for language tiles.

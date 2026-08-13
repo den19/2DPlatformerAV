@@ -1404,7 +1404,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e5b6c71882579674d80251023c224496, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Jumpalia2D.I18n.LocalizedTmp
+  m_EditorClassIdentifier: Assembly-CSharp::Jumpalia2DVEA.I18n.LocalizedTmp
   key: menu.continue
   applyRtl: 1
 --- !u!114 &93835211
@@ -3458,7 +3458,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e5b6c71882579674d80251023c224496, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Jumpalia2D.I18n.LocalizedTmp
+  m_EditorClassIdentifier: Assembly-CSharp::Jumpalia2DVEA.I18n.LocalizedTmp
   key: menu.credits
   applyRtl: 1
 --- !u!114 &267125101
@@ -4123,7 +4123,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e5b6c71882579674d80251023c224496, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Jumpalia2D.I18n.LocalizedTmp
+  m_EditorClassIdentifier: Assembly-CSharp::Jumpalia2DVEA.I18n.LocalizedTmp
   key: menu.share
   applyRtl: 1
 --- !u!114 &361914957
@@ -11633,7 +11633,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e5b6c71882579674d80251023c224496, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Jumpalia2D.I18n.LocalizedTmp
+  m_EditorClassIdentifier: Assembly-CSharp::Jumpalia2DVEA.I18n.LocalizedTmp
   key: menu.subtitle
   applyRtl: 1
 --- !u!114 &874347850
@@ -11656,7 +11656,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: // MAINFRAME LINK READY
+  m_text: // JUMP WITH PLEASURE
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: d393f12bd75574ef991a7a2c74b29c69, type: 2}
   m_sharedMaterial: {fileID: 21623678745554260, guid: d393f12bd75574ef991a7a2c74b29c69,
@@ -12071,7 +12071,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e5b6c71882579674d80251023c224496, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Jumpalia2D.I18n.LocalizedTmp
+  m_EditorClassIdentifier: Assembly-CSharp::Jumpalia2DVEA.I18n.LocalizedTmp
   key: menu.options
   applyRtl: 1
 --- !u!114 &897943471
@@ -12965,7 +12965,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e5b6c71882579674d80251023c224496, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Jumpalia2D.I18n.LocalizedTmp
+  m_EditorClassIdentifier: Assembly-CSharp::Jumpalia2DVEA.I18n.LocalizedTmp
   key: lang.picker.title
   applyRtl: 1
 --- !u!222 &942724604
@@ -14631,7 +14631,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e5b6c71882579674d80251023c224496, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Jumpalia2D.I18n.LocalizedTmp
+  m_EditorClassIdentifier: Assembly-CSharp::Jumpalia2DVEA.I18n.LocalizedTmp
   key: lang.picker.close
   applyRtl: 1
 --- !u!222 &1069583852
@@ -15975,7 +15975,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e5b6c71882579674d80251023c224496, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Jumpalia2D.I18n.LocalizedTmp
+  m_EditorClassIdentifier: Assembly-CSharp::Jumpalia2DVEA.I18n.LocalizedTmp
   key: menu.tap_to_close
   applyRtl: 1
 --- !u!114 &1166600527
@@ -17835,7 +17835,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e5b6c71882579674d80251023c224496, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Jumpalia2D.I18n.LocalizedTmp
+  m_EditorClassIdentifier: Assembly-CSharp::Jumpalia2DVEA.I18n.LocalizedTmp
   key: menu.exit
   applyRtl: 1
 --- !u!114 &1329387454
@@ -21455,7 +21455,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e5b6c71882579674d80251023c224496, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Jumpalia2D.I18n.LocalizedTmp
+  m_EditorClassIdentifier: Assembly-CSharp::Jumpalia2DVEA.I18n.LocalizedTmp
   key: menu.title
   applyRtl: 1
 --- !u!114 &1568038647
@@ -21478,7 +21478,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: JUMPALIA 2D
+  m_text: JAMPALIA 2D VEA
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: d393f12bd75574ef991a7a2c74b29c69, type: 2}
   m_sharedMaterial: {fileID: 21623678745554260, guid: d393f12bd75574ef991a7a2c74b29c69,
@@ -25447,7 +25447,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e5b6c71882579674d80251023c224496, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Jumpalia2D.I18n.LocalizedTmp
+  m_EditorClassIdentifier: Assembly-CSharp::Jumpalia2DVEA.I18n.LocalizedTmp
   key: menu.start
   applyRtl: 1
 --- !u!114 &1931832747

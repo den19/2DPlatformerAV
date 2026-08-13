@@ -6,7 +6,7 @@ using UnityEditor;
 using UnityEngine;
 using Debug = UnityEngine.Debug;
 
-namespace Jumpalia2D.Editor
+namespace Jumpalia2DVEA.Editor
 {
     /// <summary>
     /// Unity menus to install/deploy the release APK via ADB (USB) or Bluetooth scripts.
@@ -16,7 +16,7 @@ namespace Jumpalia2D.Editor
         const int MenuPriority = 50;
         const string PackageId = AndroidApkBuilder.ApplicationId;
 
-        [MenuItem("JUMPALIA2D/Android/Install APK via ADB (USB)", false, MenuPriority)]
+        [MenuItem("JAMPALIA2DVEA/Android/Install APK via ADB (USB)", false, MenuPriority)]
         public static void InstallApkViaAdb()
         {
             var apk = AndroidApkBuilder.GetApkOutputPath();
@@ -24,7 +24,7 @@ namespace Jumpalia2D.Editor
             {
                 EditorUtility.DisplayDialog(
                     "Install APK via ADB",
-                    $"APK not found:\n{apk}\n\nBuild first (JUMPALIA2D → Build Release APK) or use Build and Install.",
+                    $"APK not found:\n{apk}\n\nBuild first (JAMPALIA2DVEA → Build Release APK) or use Build and Install.",
                     "OK");
                 return;
             }
@@ -33,7 +33,7 @@ namespace Jumpalia2D.Editor
             ShowScriptResult("Install APK via ADB", result);
         }
 
-        [MenuItem("JUMPALIA2D/Android/Build and Install APK via ADB (USB)", false, MenuPriority + 1)]
+        [MenuItem("JAMPALIA2DVEA/Android/Build and Install APK via ADB (USB)", false, MenuPriority + 1)]
         public static void BuildAndInstallApkViaAdb()
         {
             if (!AndroidApkBuilder.BuildApk(exitEditorOnFinish: false))
@@ -52,7 +52,7 @@ namespace Jumpalia2D.Editor
                 prefix: $"Built {PlayerSettings.bundleVersion} (code {PlayerSettings.Android.bundleVersionCode}).\n\n");
         }
 
-        [MenuItem("JUMPALIA2D/Android/Deploy APK via Bluetooth", false, MenuPriority + 10)]
+        [MenuItem("JAMPALIA2DVEA/Android/Deploy APK via Bluetooth", false, MenuPriority + 10)]
         public static void DeployApkViaBluetooth()
         {
             var apk = AndroidApkBuilder.GetApkOutputPath();
@@ -69,7 +69,7 @@ namespace Jumpalia2D.Editor
             ShowScriptResult("Deploy APK via Bluetooth", result);
         }
 
-        [MenuItem("JUMPALIA2D/Android/Build and Deploy APK via Bluetooth", false, MenuPriority + 11)]
+        [MenuItem("JAMPALIA2DVEA/Android/Build and Deploy APK via Bluetooth", false, MenuPriority + 11)]
         public static void BuildAndDeployApkViaBluetooth()
         {
             if (!AndroidApkBuilder.BuildApk(exitEditorOnFinish: false))

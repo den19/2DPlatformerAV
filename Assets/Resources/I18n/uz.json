@@ -2,11 +2,11 @@
   "entries": [
     {
       "key": "menu.title",
-      "value": "JUMPALIA 2D"
+      "value": "JAMPALIA 2D VEA"
     },
     {
       "key": "menu.subtitle",
-      "value": "// ASOSIY ALOQA TAYYOR"
+      "value": "// ZAVQ BILAN SAKRANG"
     },
     {
       "key": "menu.continue",
@@ -50,11 +50,11 @@
     },
     {
       "key": "credits.body",
-      "value": "JUMPALIA2D\ndensappstudio\nUnity bilan yaratilgan"
+      "value": "JAMPALIA 2D VEA\ndensappstudio\nUnity bilan yaratilgan"
     },
     {
       "key": "share.message",
-      "value": "Men JUMPALIA2D o'ynayapman!"
+      "value": "Men JAMPALIA 2D VEA o'ynayapman!"
     },
     {
       "key": "share.copied",

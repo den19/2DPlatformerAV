@@ -1,4 +1,4 @@
-using Jumpalia2D.I18n;
+using Jumpalia2DVEA.I18n;
 using Platformer.UI;
 using TMPro;
 using UnityEditor;
@@ -10,7 +10,7 @@ using UnityEngine.EventSystems;
 using UnityEngine.InputSystem.UI;
 using UnityEngine.UI;
 
-namespace Jumpalia2D.Editor
+namespace Jumpalia2DVEA.Editor
 {
     /// <summary>
     /// Builds a static MainMenu scene hierarchy (Canvas UI authored in the scene),
@@ -45,7 +45,7 @@ namespace Jumpalia2D.Editor
             new TileDef { Name = "ExitTile", LocKey = "menu.exit", FallbackLabel = "EXIT", Accent = new Color(0.92f, 0.34f, 0.34f, 1f), Method = nameof(MainMenuController.OnExit) },
         };
 
-        [MenuItem("JUMPALIA2D/Create Main Menu Scene")]
+        [MenuItem("JAMPALIA2DVEA/Create Main Menu Scene")]
         public static void CreateFromMenu()
         {
             CreateOrRefresh();
@@ -165,13 +165,13 @@ namespace Jumpalia2D.Editor
             crt.anchoredPosition = new Vector2(0f, 52f);
             crt.sizeDelta = new Vector2(40f, 40f);
 
-            var title = CreateLocalizedTmp("Title", header.transform, font, "menu.title", "JUMPALIA 2D", 58f, Color.white);
+            var title = CreateLocalizedTmp("Title", header.transform, font, "menu.title", "JAMPALIA 2D VEA", 58f, Color.white);
             var trt = title.rectTransform;
             trt.anchorMin = trt.anchorMax = trt.pivot = new Vector2(0.5f, 0.5f);
             trt.anchoredPosition = new Vector2(0f, -48f);
             trt.sizeDelta = new Vector2(860f, 70f);
 
-            var subtitle = CreateLocalizedTmp("Subtitle", header.transform, font, "menu.subtitle", "// MAINFRAME LINK READY", 20f,
+            var subtitle = CreateLocalizedTmp("Subtitle", header.transform, font, "menu.subtitle", "// JUMP WITH PLEASURE", 20f,
                 new Color(0.40f, 0.85f, 0.90f, 0.85f));
             var srt = subtitle.rectTransform;
             srt.anchorMin = srt.anchorMax = srt.pivot = new Vector2(0.5f, 0.5f);
